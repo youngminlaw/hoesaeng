@@ -535,7 +535,7 @@ function send(d){
   if(!CONFIG.ENDPOINT){console.log('[영민] 접수 주소 미연결',body);return}
   fetch(CONFIG.ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body),keepalive:true}).catch(()=>{});
 }
-function lead(d){send({type:'lead',...d})}
+function lead(d){send({type:'lead',...d});visit.lead(d.src==='하단 바'?'하단 바':'신청서')}
 function okPhone(v){return /^01[016789]\d{7,8}$/.test(v.replace(/\D/g,''))}
 
 /* ── 진단 질문 ── */
@@ -627,9 +627,9 @@ const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&qu
 function doneConsult(){setTimeout(()=>location.href='complete.html',250)}
 $('#fGo').addEventListener('click',()=>{
   const nm=$('#fNm').value.trim(),ph=$('#fPh').value,er=$('#fErr');
-  if(nm.length<2){er.textContent='이름을 적어주세요.';return $('#fNm').focus()}
-  if(!okPhone(ph)){er.textContent='연락처를 다시 확인해주세요.';return $('#fPh').focus()}
-  if(!$('#fAg').checked){er.textContent='개인정보 동의가 필요합니다.';return}
+  if(nm.length<2){visit.err('이름');er.textContent='이름을 적어주세요.';return $('#fNm').focus()}
+  if(!okPhone(ph)){visit.err('연락처');er.textContent='연락처를 다시 확인해주세요.';return $('#fPh').focus()}
+  if(!$('#fAg').checked){visit.err('동의');er.textContent='개인정보 동의가 필요합니다.';return}
   er.textContent='';
   if($('#fGo').disabled)return;$('#fGo').disabled=true;
   const field=picked('#fField');
@@ -641,9 +641,9 @@ $('#fGo').addEventListener('click',()=>{
 const qbar=$('#qbar');
 $('#bGo').addEventListener('click',()=>{
   const nm=$('#bNm').value.trim(),ph=$('#bPh').value;
-  if(nm.length<2){$('#bNm').focus();$('#bNm').placeholder='이름을 적어주세요';return}
-  if(!okPhone(ph)){$('#bPh').focus();$('#bPh').value='';$('#bPh').placeholder='번호를 확인해주세요';return}
-  if(!$('#bAg').checked){alert('개인정보 동의가 필요합니다.');return}
+  if(nm.length<2){visit.err('이름');$('#bNm').focus();$('#bNm').placeholder='이름을 적어주세요';return}
+  if(!okPhone(ph)){visit.err('연락처');$('#bPh').focus();$('#bPh').value='';$('#bPh').placeholder='번호를 확인해주세요';return}
+  if(!$('#bAg').checked){visit.err('동의');alert('개인정보 동의가 필요합니다.');return}
   if($('#bGo').disabled)return;$('#bGo').disabled=true;
   lead({src:'하단 바',name:nm,phone:ph.replace(/\D/g,'')});
   window.__bname=nm;
@@ -669,6 +669,65 @@ const vp=$('#vpop'),vb=$('#vbox');
 $$('[data-yt]').forEach(b=>b.addEventListener('click',()=>{vb.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&playsinline=1&rel=0" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe>`;vp.classList.add('on')}));
 $$('.pop').forEach(p=>p.addEventListener('click',e=>{if(e.target===p||e.target.classList.contains('x')){p.classList.remove('on');if(p===vp)vb.innerHTML=''}}));
 $$('[data-privacy]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();$('#ppop').classList.add('on')}));
+
+/* ── 방문 기록: 체류시간·스크롤·나간 구간 → 시트 '방문' 탭 (이름·연락처 등 입력 내용은 보내지 않음) ── */
+const visit=(()=>{
+  const api=CONFIG.ENDPOINT,local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  // 내 컴퓨터에서 열어본 화면은 실제 시트에 기록하지 않음
+  if(!api||navigator.webdriver||(local&&api.includes('script.google.com')))return{lead(){},err(){}};
+  const rid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+  let uid;try{uid=localStorage.getItem('ym_uid');if(!uid){uid=rid();localStorage.setItem('ym_uid',uid)}}catch(e){uid=rid()}
+  const v={vid:rid(),uid,dwell:0,scroll:0,form:false,lead:'',last:0,secs:'',f:'',fl:'',q:'',ql:'',err:'',yt:'',
+    device:/Mobi|Android|iPhone|iPod/i.test(navigator.userAgent)?'모바일':'PC',...utm()};
+  // 화면이 실제로 보이는 동안만 시간을 셈
+  let since=document.visibilityState==='visible'?Date.now():0,acc=0,later;
+  const secs=$$('section'),secT=secs.map(()=>0);
+  function post(){
+    v.dwell=Math.min(1800,Math.round((acc+(since?Date.now()-since:0))/1000));v.secs=secT.join('|');
+    const body='visit:'+JSON.stringify(v);let ok=false;
+    try{ok=navigator.sendBeacon&&navigator.sendBeacon(api,new Blob([body],{type:'text/plain'}))}catch(e){}
+    if(!ok)fetch(api,{method:'POST',mode:'no-cors',body,keepalive:true}).catch(()=>{});
+  }
+  const soon=()=>{clearTimeout(later);later=setTimeout(post,1500)};
+  function onScroll(){
+    const p=Math.min(100,Math.round((scrollY+innerHeight)/(document.documentElement.scrollHeight||1)*100));
+    if(p>v.scroll)v.scroll=p;
+    if($('#apply').getBoundingClientRect().top<innerHeight*.7)v.form=true;
+  }
+  addEventListener('scroll',onScroll,{passive:true});
+  // 화면 가운데에 걸린 구간을 1초마다 셈
+  setInterval(()=>{
+    if(document.visibilityState!=='visible')return;
+    let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<=innerHeight*.5)k=i});
+    v.last=k;if(secT[k]<1800)secT[k]++;
+  },1000);
+  // 어느 칸까지 채웠는지만 기록: o 시작 · n 이름 · p 연락처 · c 상담분야 · m 남기고 싶은 말 · s 버튼 · x 추가 질문 확인
+  const NM={n:'이름',p:'연락처',c:'상담분야',m:'남기고 싶은 말',s:'신청 버튼'};
+  const add=(k,c)=>{if(!v[k].includes(c)){v[k]+=c;soon()}};
+  function track(root,k,which){
+    ['focusin','input','change'].forEach(ev=>$(root).addEventListener(ev,e=>{
+      const c=which(e.target);if(!c)return;
+      add(k,'o');if(v[k+'l']!==NM[c]){v[k+'l']=NM[c];soon()}
+      if(ev==='focusin')return;
+      if(c==='p'?okPhone(e.target.value):c==='c'?e.target.checked:e.target.value.trim())add(k,c);
+    }));
+  }
+  const kind=e=>e.type==='tel'?'p':e.tagName==='TEXTAREA'?'m':e.type==='text'?'n':e.closest('.chk')?'c':'';
+  track('#fc','f',kind);track('#qbar','q',kind);
+  [['#fGo','f'],['#bGo','q']].forEach(([b,k])=>$(b).addEventListener('click',()=>{add(k,'o');add(k,'s');v[k+'l']=NM.s},true));
+  $('#sGo').addEventListener('click',()=>add('q','x'),true);
+  $$('[data-yt]').forEach((b,i)=>b.addEventListener('click',()=>add('yt',String(i+1))));
+
+  document.addEventListener('visibilitychange',()=>{
+    if(document.visibilityState==='hidden'){if(since){acc+=Date.now()-since;since=0}post()}else since=Date.now();
+  });
+  addEventListener('pagehide',()=>{if(document.visibilityState!=='hidden')post()});
+  onScroll();
+  setTimeout(post,1500);
+  // 인스타·페북 앱은 창을 닫을 때 기록이 빠지기도 해서 중간에도 저장
+  [8,20,45,90,180].forEach(s=>setTimeout(()=>{if(document.visibilityState==='visible')post()},s*1000));
+  return{lead(t){v.lead=t;if(t==='신청서')v.form=true;post()},err(r){v.err=r;soon()}};
+})();
 
 </script>
 </body>

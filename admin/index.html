@@ -73,7 +73,52 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
 .more{display:block;width:100%;height:46px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font-weight:700}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;z-index:20;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
-@media(max-width:560px){.sum{grid-template-columns:repeat(2,1fr)}}
+/* 화면 전환 */
+.nav{max-width:980px;margin:0 auto;padding:0 16px;display:flex;gap:20px}
+.nav button{border:0;background:none;color:rgba(255,255,255,.6);font-size:15px;font-weight:700;padding:6px 0 11px;border-bottom:3px solid transparent}
+.nav button.on{color:#fff;border-bottom-color:var(--amber)}
+/* 방문 통계 */
+.vf{display:flex;flex-wrap:wrap;gap:8px}
+.vf select{height:42px;border:1.5px solid var(--line);border-radius:10px;padding:0 10px;background:#fff;max-width:100%}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.kp div{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px 12px}
+.kp small{display:block;font-size:12.5px;color:var(--sub)}
+.kp b{display:block;margin-top:2px;font-size:25px;letter-spacing:-.04em}
+.kp span{display:block;margin-top:2px;font-size:12.5px;color:var(--sub);min-height:17px}
+.kp .hot b{color:var(--amber-d)}
+.pn{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:18px 16px;margin-top:10px}
+.pn h2{margin:0;font-size:17px;letter-spacing:-.04em}
+.pn .ht{margin:3px 0 0;font-size:13px;color:var(--sub);line-height:1.5}
+.pn .say{margin:12px 0 0;font-size:15px;line-height:1.55}
+.pn .say b{color:var(--red)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+.bars{margin-top:14px;display:grid;gap:9px}
+.bars .r{display:grid;grid-template-columns:92px 1fr 88px;align-items:center;gap:10px;font-size:13.5px}
+.bars .t{height:12px;border-radius:4px;background:#efebe2;overflow:hidden}
+.bars .t i{display:block;height:100%;background:#8c9ab0}
+.bars .key .t i{background:var(--navy)}
+.bars .r b{text-align:right;font-variant-numeric:tabular-nums}
+.bars .r b small{margin-left:4px;color:var(--sub);font-weight:500}
+.wy{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:13.5px;line-height:1.75}
+.sc{overflow-x:auto;margin-top:12px}
+.sc table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+.sc th{padding:8px 6px;text-align:right;color:var(--sub);font-weight:600;font-size:12.5px;white-space:nowrap;border-bottom:1.5px solid var(--line)}
+.sc td{padding:11px 6px;text-align:right;white-space:nowrap;border-bottom:1px solid #efebe2}
+.sc th:first-child,.sc td:first-child{text-align:left;padding-left:0;font-weight:700}
+.sc td small{color:var(--sub);margin-left:4px}
+.sc td.w{color:var(--red);font-weight:800}
+.sc td.nm{max-width:210px;overflow:hidden;text-overflow:ellipsis}
+.sc td.no{text-align:center;color:var(--sub);font-weight:500;padding:26px 0}
+.cols{display:flex;align-items:flex-end;gap:4px;height:176px;margin-top:14px;padding-bottom:22px}
+.cols .c{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;position:relative}
+.cols .c i{display:block;width:100%;max-width:34px;background:#b9c1cd;border-radius:4px 4px 0 0;position:relative;overflow:hidden}
+.cols .c i u{position:absolute;left:0;right:0;bottom:0;background:var(--amber)}
+.cols .c em{font-style:normal;font-size:11.5px;font-weight:700;margin-bottom:3px}
+.cols .c small{position:absolute;bottom:-20px;font-size:11px;color:var(--sub);white-space:nowrap}
+.lg2{display:flex;gap:14px;font-size:12.5px;color:var(--sub);margin-top:8px}
+.lg2 i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+@media(max-width:760px){.g2{grid-template-columns:1fr}}
+@media(max-width:560px){.sum,.kp{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -94,8 +139,40 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     <button id="reload">새로고침</button>
     <button id="csv">엑셀 받기</button>
     <button id="logout">나가기</button>
-  </div></header>
-  <main>
+  </div>
+  <nav class="nav"><button class="on" data-v="leadsView">상담 신청</button><button data-v="statsView">방문 통계</button></nav>
+  </header>
+  <main id="statsView" class="hide">
+    <div class="vf">
+      <select id="vRange"><option value="1">오늘</option><option value="7" selected>최근 7일</option><option value="30">최근 30일</option></select>
+      <select id="vCamp"><option value="">캠페인 전체</option></select>
+      <select id="vDev"><option value="">기기 전체</option><option>모바일</option><option>PC</option></select>
+    </div>
+    <p class="cnt" id="vNote"></p>
+    <div class="kp">
+      <div><small>들어온 사람</small><b id="kUsers">-</b><span id="kVisits"></span></div>
+      <div><small>평균 체류시간</small><b id="kDwell">-</b><span id="kMid"></span></div>
+      <div><small>평균 스크롤</small><b id="kScroll">-</b><span id="kBounce"></span></div>
+      <div class="hot"><small>신청한 비율</small><b id="kConv">-</b><span id="kConvN"></span></div>
+    </div>
+    <section class="pn">
+      <h2>어디서 나갔나요</h2>
+      <p class="ht">마지막으로 보고 있던 구간이에요. 신청한 방문은 나간 수에서 뺐어요.</p>
+      <p class="say" id="secSay"></p>
+      <div class="sc"><table><thead><tr><th>구간</th><th>본 비율</th><th>머문 시간</th><th>여기서 나감</th></tr></thead><tbody id="secRows"></tbody></table></div>
+    </section>
+    <div class="g2">
+      <section class="pn"><h2>어디까지 내려봤나요</h2><p class="ht">그 위치까지 스크롤한 방문의 비율</p><div class="bars" id="scrollBars"></div></section>
+      <section class="pn"><h2>얼마나 머물렀나요</h2><p class="ht">화면을 실제로 보고 있던 시간</p><div class="bars" id="dwellBars"></div></section>
+      <section class="pn"><h2>하단 바, 어디서 멈췄나요</h2><p class="ht">하단 바에 입력을 시작한 방문 기준</p><div class="bars" id="quickBars"></div><div class="wy" id="quickWhy"></div></section>
+      <section class="pn"><h2>신청서, 어디서 멈췄나요</h2><p class="ht">맨 아래 신청서를 본 방문 기준</p><div class="bars" id="formBars"></div><div class="wy" id="formWhy"></div></section>
+      <section class="pn"><h2>상담 영상을 봤나요</h2><p class="ht">영상 구간을 본 방문 중 재생을 누른 비율</p><div class="bars" id="ytBars"></div></section>
+      <section class="pn"><h2>신청한 사람과 안 한 사람</h2><p class="ht">가운데 값 기준. 신청한 쪽은 입력한 시간도 포함돼요.</p><div class="sc"><table><thead><tr><th>구분</th><th>방문</th><th>머문 시간</th><th>스크롤</th></tr></thead><tbody id="cmpRows"></tbody></table></div></section>
+    </div>
+    <section class="pn"><h2 id="trT">날짜별 방문</h2><div class="lg2"><span><i style="background:#b9c1cd"></i>방문</span><span><i style="background:var(--amber)"></i>신청</span></div><div class="cols" id="trend"></div></section>
+    <section class="pn"><h2>광고별</h2><p class="ht">광고 링크에 붙인 utm_campaign · utm_content 기준</p><div class="sc"><table><thead><tr><th>캠페인 / 소재</th><th>방문</th><th>평균 체류</th><th>평균 스크롤</th><th>신청</th><th>신청 비율</th></tr></thead><tbody id="campRows"></tbody></table></div></section>
+  </main>
+  <main id="leadsView">
     <div class="sum">
       <div><small>오늘 신청</small><b id="sToday">0</b></div>
       <div><small>최근 7일</small><b id="sWeek">0</b></div>
@@ -122,12 +199,12 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
   var $ = function(id){ return document.getElementById(id); };
   var pw = ''; try { pw = sessionStorage.getItem(KEY) || ''; } catch(e){}
   var rows = [], statuses = ['신규','부재중','통화 완료','상담 예약','수임','보류','안 맞음','중복'], tab = '전체', shown = PAGE;
-  var ERR = { wrong_password:'비밀번호가 맞지 않아요.', locked:'실패가 많아 10분간 잠겼어요. 잠시 후 다시 시도해 주세요.', not_configured:'시트 스크립트 속성에 ADMIN_PASSWORD가 없어요.', network:'시트에 연결할 수 없어요.', not_found:'시트에서 이 신청을 찾지 못했어요. 새로고침 후 다시 해주세요.', unknown_action:'시트 스크립트가 옛 버전이에요. 새 버전으로 배포해 주세요.' };
+  var ERR = { wrong_password:'비밀번호가 맞지 않아요.', locked:'실패가 많아 10분간 잠겼어요. 잠시 후 다시 시도해 주세요.', not_configured:'시트 스크립트 속성에 ADMIN_PASSWORD가 없어요.', network:'시트에 연결할 수 없어요.', not_found:'시트에서 이 신청을 찾지 못했어요. 새로고침 후 다시 해주세요.', bad_request:'시트 스크립트가 옛 버전이에요. 새 버전으로 배포해 주세요.', unknown_action:'시트 스크립트가 옛 버전이에요. 새 버전으로 배포해 주세요.' };
 
   async function api(action, extra){
     var body = Object.assign({ action: action, password: pw }, extra || {});
     try {
-      var res = await fetch(API, { method:'POST', body: JSON.stringify(body) });
+      var res = await fetch(API, { method:'POST', body: (action==='stats'?'stats:':'')+JSON.stringify(body) });
       return await res.json();
     } catch(e){ return { ok:false, error:'network' }; }
   }
@@ -142,7 +219,7 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     enter();
   });
   $('logout').addEventListener('click', function(){ try{ sessionStorage.removeItem(KEY); }catch(e){} location.reload(); });
-  $('reload').addEventListener('click', load);
+  $('reload').addEventListener('click', function(){ $('statsView').classList.contains('hide') ? load() : loadVisits(); });
 
   function enter(){ $('loginView').classList.add('hide'); $('appView').classList.remove('hide'); load(); }
   async function load(){
@@ -243,6 +320,103 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
     a.download='영민_상담신청_'+kst(0)+'.csv'; a.click();
   });
+
+  // ---------- 방문 통계 ----------
+  var visits = null, SECS = ['첫 화면','약력','공감 글','상담 영상','신청서'];
+  var YT = ['퇴직금도 뺏길까','월급 적어도 가능','남친 대신 대출','회생·채무조정'];
+  document.querySelectorAll('.nav button').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('.nav button').forEach(function(x){ x.classList.toggle('on', x===b); });
+      $('leadsView').classList.toggle('hide', b.dataset.v!=='leadsView');
+      $('statsView').classList.toggle('hide', b.dataset.v!=='statsView');
+      $('csv').classList.toggle('hide', b.dataset.v!=='leadsView');
+      if(b.dataset.v==='statsView' && !visits) loadVisits();
+    });
+  });
+  async function loadVisits(){
+    $('vNote').textContent='불러오는 중…';
+    var r = await api('stats', { days:31 });
+    if(!r.ok){ $('vNote').textContent = ERR[r.error] || '불러오기 실패'; return; }
+    visits = r.rows || [];
+    var keep=$('vCamp').value, camps=Array.from(new Set(visits.map(function(v){ return v.camp; }).filter(Boolean))).sort();
+    $('vCamp').innerHTML='<option value="">캠페인 전체</option>'+camps.map(function(c){ return '<option>'+esc(c)+'</option>'; }).join('');
+    $('vCamp').value = camps.indexOf(keep)>=0 ? keep : '';
+    drawVisits();
+  }
+  ['vRange','vCamp','vDev'].forEach(function(id){ $(id).addEventListener('change', drawVisits); });
+  function pct(x,n){ return n ? Math.round(x/n*100) : 0; }
+  function pct1(x,n){ return n ? Math.round(x/n*1000)/10 : 0; }
+  function dur(s){ s=Math.round(s); return s<60 ? s+'초' : Math.floor(s/60)+'분'+(s%60?' '+s%60+'초':''); }
+  function avg(l,f){ return l.length ? l.reduce(function(p,v){ return p+f(v); },0)/l.length : 0; }
+  function mid(l){ if(!l.length) return 0; var s=l.slice().sort(function(x,y){ return x-y; }), m=s.length>>1; return s.length%2 ? s[m] : (s[m-1]+s[m])/2; }
+  function bars(list,n){ return list.map(function(b){ return '<div class="r'+(b[2]?' key':'')+'"><span>'+b[0]+'</span><div class="t"><i style="width:'+pct(b[1],n)+'%"></i></div><b>'+pct(b[1],n)+'%<small>'+b[1]+'회</small></b></div>'; }).join(''); }
+  function none(n){ return '<tr><td class="no" colspan="'+n+'">이 기간에 방문 기록이 없어요</td></tr>'; }
+  function secT(v,i){ return Number(String(v.secs).split('|')[i]) || 0; }
+  function kday(ms){ return new Date(ms+9*3600e3).toISOString().slice(0,10); }
+
+  function drawVisits(){
+    if(!visits) return;
+    var days=+$('vRange').value, camp=$('vCamp').value, dev=$('vDev').value, from=kst(days-1);
+    var L=visits.filter(function(v){ return kday(v.t)>=from && (!camp||v.camp===camp) && (!dev||v.dev===dev); }), n=L.length;
+    var W=L.filter(function(v){ return v.lead; }), O=L.filter(function(v){ return !v.lead; });
+    var cnt=function(l,f){ return l.filter(f).length; };
+    var bar=cnt(W,function(v){ return v.lead==='하단 바'; });
+
+    $('vNote').textContent = n ? '방문 '+n+'회 · 모바일 '+pct(cnt(L,function(v){ return v.dev==='모바일'; }),n)+'%' : '이 기간에 방문 기록이 없어요. 새 버전을 올린 뒤부터 쌓여요.';
+    $('kUsers').textContent = new Set(L.map(function(v){ return v.u; })).size+'명';
+    $('kVisits').textContent = '방문 '+n+'회';
+    $('kDwell').textContent = n ? dur(avg(L,function(v){ return v.d; })) : '-';
+    $('kMid').textContent = n ? '가운데 값 '+dur(mid(L.map(function(v){ return v.d; }))) : '';
+    $('kScroll').textContent = n ? Math.round(avg(L,function(v){ return v.s; }))+'%' : '-';
+    $('kBounce').textContent = n ? '10초 안에 나감 '+pct(cnt(O,function(v){ return v.d<10; }),n)+'%' : '';
+    $('kConv').textContent = n ? pct1(W.length,n)+'%' : '-';
+    $('kConvN').textContent = n ? '하단 바 '+bar+' · 신청서 '+(W.length-bar) : '';
+
+    // 나간 구간
+    var ex=SECS.map(function(s){ return cnt(O,function(v){ return v.out===s; }); }), worst=Math.max.apply(null,ex);
+    $('secSay').innerHTML = worst>0 ? '가장 많이 나간 곳은 <b>'+SECS[ex.indexOf(worst)]+'</b>이에요. 신청 안 한 방문의 '+pct(worst,O.length)+'%가 여기서 나갔어요.' : '';
+    $('secRows').innerHTML = n ? SECS.map(function(s,i){
+      var saw=L.filter(function(v){ return secT(v,i)>0 || v.out===s; });
+      return '<tr><td>'+s+'</td><td>'+pct(saw.length,n)+'%<small>'+saw.length+'회</small></td><td>'+(saw.length?dur(mid(saw.map(function(v){ return secT(v,i); }))):'-')+
+        '</td><td'+(ex[i]===worst&&worst?' class="w"':'')+'>'+pct(ex[i],O.length)+'%<small>'+ex[i]+'회</small></td></tr>';
+    }).join('') : none(4);
+
+    // 스크롤·체류
+    var seen=L.filter(function(v){ return v.form || v.f; });
+    $('scrollBars').innerHTML = bars([25,50,75].map(function(p){ return [p+'% 지점', cnt(L,function(v){ return v.s>=p; })]; }).concat([['신청서 도달',seen.length,1],['맨 끝까지',cnt(L,function(v){ return v.s>=98; })]]),n);
+    $('dwellBars').innerHTML = bars([['10초 미만',0,10],['10~30초',10,30],['30초~1분',30,60],['1~3분',60,180],['3분 이상',180,1e9]].map(function(b){ return [b[0], cnt(L,function(v){ return v.d>=b[1]&&v.d<b[2]; })]; }),n);
+
+    // 입력 단계
+    var has=function(k,c){ return function(v){ return v[k].indexOf(c)>=0; }; };
+    var tally=function(l,k){ var g={}; l.forEach(function(v){ if(v[k]) g[v[k]]=(g[v[k]]||0)+1; }); return Object.keys(g).sort(function(x,y){ return g[y]-g[x]; }).map(function(x){ return esc(x)+' '+g[x]+'회'; }).join(' · ')||'없음'; };
+    var why=function(l,k){ var q=l.filter(function(v){ return !v.lead; }); return '시작했지만 신청 안 함 <b>'+q.length+'회</b><br>마지막으로 만진 칸: '+tally(q,k)+'<br>버튼을 눌렀는데 막힌 이유: '+tally(q,'err'); };
+    var Q=L.filter(function(v){ return v.q; });
+    $('quickBars').innerHTML = bars([['입력 시작',Q.length],['이름',cnt(Q,has('q','n'))],['연락처',cnt(Q,has('q','p'))],['신청 버튼',cnt(Q,has('q','s'))],['신청 완료',cnt(Q,function(v){ return v.lead==='하단 바'; }),1],['추가 질문 확인',cnt(Q,has('q','x'))]],Q.length);
+    $('quickWhy').innerHTML = why(Q,'ql');
+    $('formBars').innerHTML = bars([['신청서 봄',seen.length],['입력 시작',cnt(seen,has('f','o'))],['이름',cnt(seen,has('f','n'))],['연락처',cnt(seen,has('f','p'))],['상담분야',cnt(seen,has('f','c'))],['신청 버튼',cnt(seen,has('f','s'))],['신청 완료',cnt(seen,function(v){ return v.lead==='신청서'; }),1]],seen.length);
+    $('formWhy').innerHTML = why(seen.filter(has('f','o')),'fl');
+
+    // 영상
+    var vs=L.filter(function(v){ return secT(v,3)>0 || v.out==='상담 영상' || v.yt; });
+    $('ytBars').innerHTML = bars([['하나라도 재생',cnt(vs,function(v){ return v.yt; }),1]].concat(YT.map(function(t,i){ return [t,cnt(vs,has('yt',String(i+1)))]; })),vs.length);
+
+    $('cmpRows').innerHTML = n ? [['신청함',W],['안 함',O]].map(function(x){ var l=x[1]; return '<tr><td>'+x[0]+'</td><td>'+l.length+'회</td><td>'+(l.length?dur(mid(l.map(function(v){ return v.d; }))):'-')+'</td><td>'+(l.length?Math.round(mid(l.map(function(v){ return v.s; })))+'%':'-')+'</td></tr>'; }).join('') : none(4);
+
+    // 날짜별 (오늘은 시간별)
+    var S=[],ix={},i;
+    $('trT').textContent = days===1 ? '오늘 시간별 방문' : '날짜별 방문';
+    if(days===1) for(i=0;i<24;i++){ ix[i]=i; S.push({l:i+'시',v:0,w:0}); }
+    else for(i=days-1;i>=0;i--){ var k=kst(i); ix[k]=S.length; S.push({l:+k.slice(5,7)+'.'+(+k.slice(8)),v:0,w:0}); }
+    L.forEach(function(v){ var s=S[ix[days===1 ? new Date(v.t+9*3600e3).getUTCHours() : kday(v.t)]]; if(s){ s.v++; if(v.lead) s.w++; } });
+    var max=Math.max.apply(null,S.map(function(s){ return s.v; }).concat([1])), ev=S.length>16?Math.ceil(S.length/8):1;
+    $('trend').innerHTML = S.map(function(s,j){ return '<div class="c" title="'+s.l+' 방문 '+s.v+'회, 신청 '+s.w+'건">'+(s.v&&S.length<=7?'<em>'+s.v+'</em>':'')+'<i style="height:'+s.v/max*125+'px"><u style="height:'+pct(s.w,s.v)+'%"></u></i>'+(j%ev===0?'<small>'+s.l+'</small>':'')+'</div>'; }).join('');
+
+    // 광고별
+    var g={};
+    L.forEach(function(v){ var t=(v.camp||(v.src?v.src+' (캠페인 없음)':'광고 표시 없는 방문'))+(v.ad?' / '+v.ad:''); (g[t]=g[t]||[]).push(v); });
+    $('campRows').innerHTML = n ? Object.keys(g).sort(function(x,y){ return g[y].length-g[x].length; }).map(function(t){ var l=g[t], w=cnt(l,function(v){ return v.lead; });
+      return '<tr><td class="nm" title="'+esc(t)+'">'+esc(t)+'</td><td>'+l.length+'</td><td>'+dur(avg(l,function(v){ return v.d; }))+'</td><td>'+Math.round(avg(l,function(v){ return v.s; }))+'%</td><td>'+w+'</td><td>'+pct1(w,l.length)+'%</td></tr>'; }).join('') : none(6);
+  }
 
   if(pw) enter();
 })();
