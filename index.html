@@ -369,6 +369,23 @@ body{max-width:480px;margin:0 auto;box-shadow:0 0 0 100vmax #e9e4da;clip-path:in
 .wi span{display:block;margin-top:3px;font-size:14.5px;line-height:1.4;letter-spacing:-.05em;color:rgba(255,255,255,.7)}
 .why figure img{aspect-ratio:2/1!important;object-fit:cover}
 @media(max-width:374px){.wi span{font-size:13.5px;letter-spacing:-.06em}}
+/* 첫 화면: 한마디 → 빚 금액 고르기 → 변호사 */
+.hr2 .hk{font-size:15.5px;color:rgba(255,255,255,.78)}.hr2 .hk b{margin:1px 0 0;font-size:20px}
+.hr2 h1{margin:14px -10px 0;white-space:nowrap;font-size:min(11.1vw,53px);line-height:1.2;font-weight:900;letter-spacing:-.07em}
+.hr2 h1 em{font-size:1em}
+.hr2 .hs{margin:10px 0 16px;font-size:17px;line-height:1.5;color:rgba(255,255,255,.82)}
+.ha{background:#fffdf8;color:var(--navy);border-radius:16px;padding:16px 14px 12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.55)}
+.ha h2{margin:0 0 12px;font-size:21px;font-weight:800;letter-spacing:-.05em}
+.ha div{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ha button{height:54px;border:0;border-radius:11px;background:var(--navy);color:#fff;font-size:17.5px;font-weight:800;letter-spacing:-.05em}
+.ha button.on{background:var(--amber);color:var(--navy)}
+.ha p{margin:10px 0 0;font-size:13.5px;letter-spacing:-.03em;color:#6a7280}
+.hr2 .hp{margin-top:0}
+.hr2 .hn p{padding:15px 2px 14px;font-size:min(4.5vw,17px);font-weight:600;color:#fff;white-space:nowrap}.hr2 .hn b{margin-top:1px;font-size:min(8.6vw,33px);line-height:1.2;font-weight:900}.hr2 .hn p:last-child b{font-size:min(7.2vw,28px);line-height:1.415}
+.hx{margin-top:26px}.hx p{margin:0;font-size:15px;color:rgba(255,255,255,.7)}
+.hx strong{display:block;margin-top:6px;font-size:25px;line-height:1.3;font-weight:800;letter-spacing:-.055em}.hx em{display:inline-block;margin-top:2px;font-style:normal;font-size:min(13.6vw,62px);line-height:1.15;font-weight:900;letter-spacing:-.06em;color:var(--amber)}.hx span b{font-weight:800}
+.hx span{display:block;margin-top:6px;white-space:nowrap;font-size:min(16.5px,4.5vw);letter-spacing:-.04em}.hx small{display:block;margin-top:10px;font-size:13px;line-height:1.55;color:rgba(255,255,255,.62)}
+@media(max-height:700px){.hr2{padding-top:10px}.hr2 .hk{font-size:13.5px}.hr2 .hk b{display:inline;margin-left:6px;font-size:15px}.hr2 h1{margin-top:4px;font-size:min(11.1vw,40px);line-height:1.16}.hr2 .hs{margin:8px 0 12px;font-size:15px;line-height:1.4}.ha{padding:12px 12px 10px}.ha h2{margin-bottom:9px;font-size:18.5px}.ha button{height:46px;font-size:16.5px}.ha p{margin-top:7px;font-size:12.5px}}
 </style>
 <!-- Facebook Pixel Code -->
 <script>
@@ -397,15 +414,17 @@ document.addEventListener('error',function(e){var m=e.target;if(m.tagName!=='IMG
 
 
 <!-- 첫 화면 -->
-<section class="top hr">
-  <p class="hk"><b>법무법인 영민</b>대한변협 등록 도산 전문변호사</p>
-  <h1><small>빚 1억 6,000만 원</small><em>1,656만 원</em>으로<br>줄일 수 있습니다</h1>
-  <p class="hs">매달 이자 200만 원 내던 빚을<br><b>3년 동안 매달 46만 원</b>으로</p>
-  <button type="button" class="btn" id="tGo">1분 자가진단 바로가기<i></i></button>
-  <p class="h1n">재산 없이 혼자 사는 월급 200만 원 기준 계산 예시</p>
+<section class="top hr hr2">
+  <p class="hk">개인회생 · 파산 전문<b>법무법인 영민</b></p>
+  <h1>당신의 빚,<br><em>다 갚지 않아도 됩니다</em></h1>
+  <p class="hs">법원이 정한 만큼만 갚고<br>남은 빚은 면책받는 제도가 있습니다</p>
+  <div class="ha" id="tGo"><h2>빚이 모두 얼마쯤 되나요?</h2>
+    <div><button type="button">3천만 원 미만</button><button type="button">3천만~5천만 원</button><button type="button">5천만~1억 원</button><button type="button">1억 원 이상</button></div>
+    <p>누르면 1분 자가진단이 시작됩니다</p></div>
   <div class="hp"><img src="img/park_hero.webp" alt="박희영 대표변호사"><p><b>박희영</b> 대표변호사</p></div>
-  <div class="hn"><p><b>빚 10억</b>1년 2개월 만에<br>면책</p><p><b>빚 9천만</b>약 10개월 만에<br>면책</p><p><b>SBS Biz</b>고수열전<br>방송 출연</p></div>
-  <small class="hc">위 금액의 이자는 연 15%로 계산했어요.<br>탕감 금액과 걸리는 기간은 사람마다 달라요.</small>
+  <div class="hn"><p>빚 10억<b>면책</b></p><p>빚 9천만<b>면책</b></p><p>고수열전 출연<b>SBS Biz</b></p></div>
+  <div class="hx"><p>개인회생 계산 예시</p><strong>빚 1억 6,000만 원 중<br><em>약 89% 탕감</em></strong><span>매달 46만 원씩 3년, <b>총 1,656만 원</b>만 갚는 경우</span>
+  <small>월급 200만 원, 재산 없이 혼자 사는 분 기준이며<br>탕감 금액과 걸리는 기간은 사람마다 다릅니다.</small></div>
 </section>
 
 <!-- 대표변호사 -->
@@ -540,7 +559,7 @@ document.addEventListener('error',function(e){var m=e.target;if(m.tagName!=='IMG
   주사무소 서울 서초구 반포대로30길 70, 5층(서초동, 우성빌딩) · 분사무소 서울 서초구 서초대로49길 5, 202호<br>
   사업자등록번호 425-88-00769<br>
   상담 결과는 개인 상황과 법원 판단에 따라 다를 수 있습니다.<br>
-  첫 화면의 탕감 금액은 재산이 없고 혼자 사는 분이 월급 200만 원에서 생계비 약 154만 원(2026년 1인 기준중위소득 60%)을 뺀 돈을 3년 동안 갚는 경우의 계산 예시로(매달 이자 200만 원은 1억 6,000만 원에 연 15%를 적용한 금액), 결과를 보장하지 않습니다. 세금처럼 탕감되지 않는 빚도 있습니다. 근거: 서울회생법원 실무준칙 제405호, 보건복지부 기준중위소득<br>
+  계산 예시의 탕감 금액은 재산이 없고 혼자 사는 분이 월급 200만 원에서 생계비 약 154만 원(2026년 1인 기준중위소득 60%)을 뺀 돈을 3년 동안 갚는 경우의 계산 예시로(매달 이자 200만 원은 1억 6,000만 원에 연 15%를 적용한 금액), 결과를 보장하지 않습니다. 세금처럼 탕감되지 않는 빚도 있습니다. 근거: 서울회생법원 실무준칙 제405호, 보건복지부 기준중위소득<br>
   <a href="#" data-privacy>개인정보처리방침</a>
 </div></footer>
 
@@ -598,7 +617,15 @@ $$('[data-tabs] button').forEach(b=>b.addEventListener('click',()=>{
   if(b.parentElement.dataset.tabs==='dg'){dgT=+b.dataset.t;dgStep=0;dgA={};dgDraw()}
   else $$('.pn').forEach(p=>p.hidden=p.dataset.p!==b.dataset.t);
 }));
-$('#tGo').addEventListener('click',()=>$('#dg').scrollIntoView({behavior:'smooth'}));
+// 첫 화면에서 고른 빚 금액: 진단은 다음 질문부터, 신청서·추가 질문에도 같은 답을 채움
+let hDebt='';
+$$('#tGo button').forEach((b,i)=>b.addEventListener('click',()=>{
+  hDebt=fAns=pick(b);
+  $('[data-tabs=dg] button').click();visit.dq(1);if(i){dgA={debt:'y'};dgStep=1;dgDraw()}
+  if(fStep<2){pick($$('.fs1[data-s="0"] .fo button')[i]);fStep=1;fDraw()}
+  pick($$('#sDebt button')[i]);
+  $('#dg').scrollIntoView({behavior:'smooth'});
+}));
 
 /* ── 1분 자가진단 ── */
 const DQ=[
@@ -665,7 +692,7 @@ dgb.addEventListener('click',e=>{
   er.textContent='';b.disabled=true;
   const yes=dgQ().filter(q=>dgA[q.k]==='y').map(q=>q.s),no=dgQ().filter(q=>dgA[q.k]==='n').map(q=>q.s);
   lead({src:'자가진단',name:nm,phone:ph.replace(/\D/g,''),field:dgb.dataset.field,
-    memo:['[자가진단] ','[빚 종류 진단] ','[급한 정도 진단] '][dgT]+'네: '+(yes.join(', ')||'없음')+' / 아니요: '+(no.join(', ')||'없음')});
+    memo:['[자가진단] ','[빚 종류 진단] ','[급한 정도 진단] '][dgT]+(hDebt?'빚 '+hDebt+' / ':'')+'네: '+(yes.join(', ')||'없음')+' / 아니요: '+(no.join(', ')||'없음')});
   doneConsult();
 });
 
