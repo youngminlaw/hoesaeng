@@ -379,7 +379,7 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     var ex=SECS.map(function(s){ return cnt(NO,function(v){ return v.out===s; }); }), worst=Math.max.apply(null,ex);
     $('secSay').innerHTML = (worst>0 ? '가장 많이 나간 곳은 <b>'+SECS[ex.indexOf(worst)]+'</b>이에요. 신청 안 한 방문의 '+pct(worst,NO.length)+'%가 여기서 나갔어요.' : '')+
       (N.length<n ? '<br><small style="color:var(--sub)">옛 구성으로 기록된 '+(n-N.length)+'회는 뺐어요.</small>' : '');
-    $('secRows').innerHTML = N.length ? SECS.map(function(s,i){
+    $('secRows').innerHTML = N.length ? [0,1,5,2,3,4,6].map(function(i){ var s=SECS[i];  // 화면에 나오는 순서
       var saw=N.filter(function(v){ return secT(v,i)>0 || v.out===s; });
       return '<tr><td>'+s+'</td><td>'+pct(saw.length,N.length)+'%<small>'+saw.length+'회</small></td><td>'+(saw.length?dur(mid(saw.map(function(v){ return secT(v,i); }))):'-')+
         '</td><td'+(ex[i]===worst&&worst?' class="w"':'')+'>'+pct(ex[i],NO.length)+'%<small>'+ex[i]+'회</small></td></tr>';

@@ -6,7 +6,7 @@
 <title>개인회생 · 파산 비밀보장 무료 상담 | 법무법인 영민</title>
 <meta name="description" content="대한변협 등록 도산 전문 박희영 대표변호사가 직접 확인하는 개인회생 · 파산 비밀보장 무료 상담.">
 <link rel="icon" href="img/favicon.png">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
   --navy:#0f1c2e; --navy2:#172a44; --navy3:#22395a;
@@ -16,7 +16,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--ivory);color:var(--ink);font-family:Pretendard,-apple-system,"Malgun Gothic",sans-serif;font-size:17px;line-height:1.65;letter-spacing:-.02em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif;font-size:17px;line-height:1.65;letter-spacing:-.02em;word-break:keep-all;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 button{font-family:inherit;cursor:pointer}
 a{color:inherit}
@@ -34,21 +34,21 @@ a{color:inherit}
 
 /* 공감 */
 .talk{background:var(--ivory);padding:80px 0 20px}
-.talk .grid{display:grid;grid-template-columns:1fr;gap:36px;align-items:center}
+.talk .grid{display:grid;grid-template-columns:1fr;gap:22px;align-items:center}
 .talk .q{margin:0;font-size:clamp(36px,9.4vw,60px);line-height:1.2;font-weight:800;letter-spacing:-.06em}
 .talk .q em{font-style:normal;color:var(--amber-d)}
 .talk p{margin:22px 0 0;font-size:clamp(18px,4.4vw,20px);line-height:1.75;color:#3b3f47}
 .talk p.last{padding:18px 20px;background:var(--white);border-radius:14px;color:var(--navy);font-weight:700}
 .talk figure{margin:0;border-radius:20px;overflow:hidden;position:relative}
-.talk figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.talk figure img{width:100%;aspect-ratio:16/9;object-fit:cover;transform:scale(1.22)}
 .vids .h2{margin-bottom:6px}
 
 /* 2 계산기 */
-.calc{background:var(--navy);color:#fff;padding:38px 0 72px}
-.calc .lead{margin-top:8px}
+.calc{background:var(--navy);color:#fff;padding:10px 0 60px}
+.calc .lead{margin-top:0;font-size:15.5px}
 .calc .hd{text-align:center}
 .calc{position:relative;margin-top:-1px}
-.board{margin:20px auto 0;max-width:880px;background:var(--navy2);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:20px 22px 24px}
+.board{margin:10px auto 0;max-width:880px;background:var(--navy2);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:14px 20px 22px}
 .ctl{display:grid;grid-template-columns:1fr;gap:20px}
 .ctl label{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;color:rgba(255,255,255,.7);margin-bottom:12px}
 .ctl label b{font-size:26px;color:#fff;letter-spacing:-.04em}
@@ -58,20 +58,20 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .fam{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .fam button{height:50px;border-radius:12px;border:1.5px solid #3a5174;background:transparent;color:#fff;font-size:17px;font-weight:700}
 .fam button.on{background:var(--amber);border-color:var(--amber);color:var(--navy)}
-.stack{margin:22px 0 0}
+.stack{margin:16px 0 0}
 .stack .lab{display:flex;justify-content:space-between;font-size:14px;color:rgba(255,255,255,.55);margin-bottom:8px}
 .stack .bar{display:flex;height:58px;border-radius:12px;overflow:hidden;background:#2a4061}
 .stack .lv{background:#4a6286;display:flex;align-items:center;padding:0 14px;font-size:14.5px;font-weight:600;white-space:nowrap;transition:flex-basis .6s cubic-bezier(.2,.8,.2,1);flex:0 0 60%;overflow:hidden}
 .stack .py{background:var(--amber);color:var(--navy);display:flex;align-items:center;justify-content:flex-end;padding:0 14px;font-size:14.5px;font-weight:800;white-space:nowrap;flex:1;overflow:hidden;transition:flex .6s}
-.out{margin:20px 0 0;text-align:center;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.16)}
-.out p{margin:0;font-size:17px;color:rgba(255,255,255,.7)}
-.out strong{display:block;margin:6px 0 0;font-size:clamp(38px,12.2vw,64px);line-height:1.12;white-space:nowrap;font-weight:800;letter-spacing:-.06em;color:#fff;font-variant-numeric:tabular-nums}
-.out .pct{display:inline-block;margin:10px 0 12px;padding:7px 16px;background:var(--amber);color:var(--navy);font-size:24px;font-weight:800;letter-spacing:-.04em;border-radius:6px}
-.out .tot{font-size:16px;color:rgba(255,255,255,.75)}
-.out .tot b{color:var(--amber2)}
+.out{min-height:136px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;margin:0 0 16px;padding:0 0 14px;border-bottom:1px solid rgba(255,255,255,.16)}
+.out p{margin:0;font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.7)}
+.out strong{display:block;margin:0;font-size:clamp(36px,11.9vw,56px);line-height:1.12;white-space:nowrap;font-weight:800;letter-spacing:-.06em;color:#fff;font-variant-numeric:tabular-nums}
+.out .pct{display:inline-block;margin:6px 0 0;padding:3px 14px;background:var(--amber);color:var(--navy);font-size:21px;font-weight:800;letter-spacing:-.04em;border-radius:6px}
+.tot{margin:22px 0 0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.16);text-align:center;font-size:16px;color:rgba(255,255,255,.75)}
+.tot b{color:var(--amber2)}
 .out.bk strong{font-size:clamp(30px,8.4vw,46px);line-height:1.24;margin:8px 0 10px;color:var(--amber)}
 .calc .note{max-width:880px;margin:18px auto 0;font-size:13px;color:rgba(255,255,255,.6);line-height:1.7;text-align:left}
-.calc .btn{margin:34px auto 0}
+.calc .btn{max-width:none;margin:20px 0 0}
 
 /* 6 대표 변호사 */
 .lw{background:var(--navy);color:#fff;padding:90px 0 80px;overflow:hidden}
@@ -191,17 +191,22 @@ footer a{color:#9aa3b1}
 body{max-width:480px;margin:0 auto;box-shadow:0 0 0 100vmax #e9e4da;clip-path:inset(0 -100vmax)}
 .qbar{max-width:480px;margin:0 auto}
 /* v6 첫 화면 + 약력 (같은 남색으로 이어짐) */
-.top{color:#fff;text-align:center;padding:24px 22px 0;background:var(--navy)}
-.top .k{margin:0;font-size:20px;font-weight:700;color:var(--amber);letter-spacing:-.03em}
-.top h1{margin:8px 0 0;font-size:46px;font-weight:900;letter-spacing:-.06em;line-height:1.15}
-.top h1 b{color:var(--amber)}
-.top .ph{width:54%;margin:14px auto 0}
-.top .ph img{width:100%;height:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
-.top .msg{margin:-34px 0 0;position:relative;font-size:29px;font-weight:800;line-height:1.38;letter-spacing:-.055em;text-shadow:0 4px 16px rgba(0,0,0,.55)}
-.top .msg em{font-style:normal;color:var(--amber)}
-.top .who{margin:14px 0 0;padding:0}
-.top .who p{margin:0;font-size:18px;line-height:1.65;color:rgba(255,255,255,.85)}
+.top{color:#fff;background:var(--navy);padding:22px 22px 0;display:grid;grid-template-columns:1fr 146px;align-items:end}
+.top .k{margin:0;font-size:17px;font-weight:800;letter-spacing:-.04em}
+.top h1{margin:6px 0 0;font-size:43px;font-weight:900;letter-spacing:-.065em;line-height:1.17;white-space:nowrap}
+.top h1 em{font-style:normal;color:var(--amber)}
+.top .who{margin:12px 0 4px;font-size:14px;line-height:1.5;letter-spacing:-.04em;color:rgba(255,255,255,.8)}
+.top .who p{margin:0;white-space:nowrap;position:relative;z-index:1}
 .top .who b{font-weight:800;color:#fff}
+.top .ph{position:relative}
+.top .ph img{width:100%;height:auto}
+.top .ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(transparent,var(--navy) 92%)}
+@media(max-height:700px){ /* 화면이 짧은 폰: 막대가 더 빨리 보이게 */
+  .top{padding-top:12px;grid-template-columns:1fr 118px}
+  .top .k{font-size:15px}.top h1{margin-top:2px;font-size:35px;line-height:1.14}.top .who{margin:6px 0 2px;font-size:13px}
+  .calc{padding-top:6px}.board{margin-top:6px;padding-top:8px}
+  .out{min-height:112px;margin-bottom:10px;padding-bottom:8px}.out .pct{margin-top:2px;font-size:19px}
+}
 .prof{color:#fff;text-align:center;padding:34px 22px 70px;background:var(--navy)}
 .prof ul{list-style:none;margin:0 0 22px;padding:0}
 .prof ul:last-child{margin:0}
@@ -229,7 +234,7 @@ body{max-width:480px;margin:0 auto;box-shadow:0 0 0 100vmax #e9e4da;clip-path:in
 .qz .an button span::before{content:"";border-left:13px solid var(--amber);border-top:8px solid transparent;border-bottom:8px solid transparent}
 .qz .note{margin:26px 0 0;font-size:14px;line-height:1.6;color:var(--sub)}
 /* 1분 자가진단 */
-.dg{background:var(--ivory2);padding:84px 0}
+.dg{background:var(--ivory2);padding:64px 0 72px}
 .dgb{margin-top:26px;background:#fff;border-radius:20px;padding:24px 20px 22px;box-shadow:0 30px 60px -34px rgba(15,28,46,.5)}
 .dgb .pg{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:700;color:var(--sub)}
 .dgb .pg div{flex:1;height:7px;border-radius:7px;background:var(--ivory2);overflow:hidden}
@@ -286,24 +291,25 @@ src="https://www.facebook.com/tr?id=1572188264779374&ev=PageView&noscript=1"/>
 
 <!-- 1. 첫 화면 -->
 <section class="top">
-  <p class="k">개인회생 · 파산전문</p>
-  <h1>법무법인 <b>영민</b></h1>
-  <div class="ph"><img src="img/park_cut.png" alt="박희영 대표변호사"></div>
-  <p class="msg">새로운 삶을 살 수 있는<br><em>희망의 빛</em>이 되어드립니다.</p>
-  <div class="who">
-    <p>대표변호사 <b>박희영</b></p>
-    <p>대한변협 공식 등록 도산 전문변호사</p>
+  <div>
+    <p class="k">법무법인 영민</p>
+    <h1>내 빚,<br><em>얼마까지<br>탕감될까?</em></h1>
+    <div class="who">
+      <p>대표변호사 <b>박희영</b></p>
+      <p>대한변협 공식 등록 도산 전문변호사</p>
+    </div>
   </div>
+  <div class="ph"><img src="img/park_cut.webp" alt="박희영 대표변호사"></div>
 </section>
 
-<!-- 2. 월급 계산기 -->
+<!-- 2. 탕감 계산기 -->
 <section class="calc dark" id="calc">
   <div class="in">
     <div class="hd">
-      <h2 class="h2">내 빚,<br><em>얼마까지 탕감될까?</em></h2>
-      <p class="lead">빚, 월급, 가족 수만 맞춰보세요.</p>
+      <p class="lead">예시 금액이에요. 내 빚과 월급으로 맞춰보세요.</p>
     </div>
     <div class="board">
+      <div class="out" id="out"></div>
       <div class="ctl">
         <div>
           <label for="debt">지금 빚 <b id="debtV">1억 6,000만 원</b></label>
@@ -318,30 +324,39 @@ src="https://www.facebook.com/tr?id=1572188264779374&ev=PageView&noscript=1"/>
           <div class="fam" id="fam"><button class="on" data-n="1">1명</button><button data-n="2">2명</button><button data-n="3">3명</button><button data-n="4">4명</button></div>
         </div>
       </div>
-      <div class="out" id="out"></div>
+      <p class="tot" id="tot"></p>
       <div class="stack">
         <div class="lab" id="lab"><span>3년 동안 갚는 돈</span><span>탕감</span></div>
         <div class="bar"><div class="lv" id="lv"></div><div class="py" id="py"></div></div>
       </div>
+      <button class="btn" id="cGo">나도 될까? 1분 진단하기<i></i></button>
     </div>
     <p class="note">재산이 없고 3년 동안 갚는 경우의 계산 예시로, 결과를 보장하지 않습니다. 월급에서 2026년 기준중위소득 60%(1인 약 154만 · 2인 252만 · 3인 322만 · 4인 390만 원)를 생계비로 뺐습니다. 집·보증금 같은 재산이나 빚의 원인, 법원 판단에 따라 금액이 달라지고, 세금처럼 탕감되지 않는 빚도 있습니다.<br>근거: 서울회생법원 실무준칙 제405호, 보건복지부 기준중위소득</p>
   </div>
 </section>
 
-<!-- 3. 공감 -->
+<!-- 3. 1분 자가진단 -->
+<section class="dg" id="dg">
+  <div class="in">
+    <h2 class="h2">그럼 나는?<br><em>1분 자가진단</em></h2>
+    <p class="lead">이름도 번호도 없이, 결과부터 보여드려요.</p>
+    <div class="dgb" id="dgb"></div>
+  </div>
+</section>
+
+<!-- 4. 공감 -->
 <section class="talk">
   <div class="in grid">
     <div class="rv">
       <h2 class="q">“빚 이야기,<br><em>꺼내기 어려우셨죠.</em>”</h2>
-      <p>상담을 신청하시는 분들 중 상당수가 처음엔 가족에게도 말하지 못한 채 몇 달, 길게는 몇 년을 혼자 버티다 오십니다.</p>
-      <p>개인회생 · 파산은 법이 정한 제도입니다.<br>지금보다 감당할 수 있는 방식으로 다시 계획을 세울 수 있습니다.</p>
-      <p class="last">해당이 되는지, 된다면 어떻게 준비해야 하는지 솔직하게 말씀드리겠습니다.</p>
+      <p>상담을 신청하시는 분들 중 상당수가 가족에게도 말하지 못한 채 혼자 버티다 오십니다.</p>
+      <p class="last">개인회생 · 파산은 법이 정한 제도입니다. 해당이 되는지부터 솔직하게 말씀드리겠습니다.</p>
     </div>
     <figure class="rv"><img src="img/office_main2.jpg" alt="법무법인 영민 사무실"></figure>
   </div>
 </section>
 
-<!-- 4. 상담 사례 -->
+<!-- 5. 상담 사례 -->
 <section class="qz">
   <div class="in">
     <h2 class="h2">실제 상담 사례,<br><em>정답을 맞혀보세요</em></h2>
@@ -374,7 +389,7 @@ src="https://www.facebook.com/tr?id=1572188264779374&ev=PageView&noscript=1"/>
   </div>
 </section>
 
-<!-- 5. 상담 영상 -->
+<!-- 6. 상담 영상 -->
 <section class="lw vids dark">
   <div class="in">
     <div class="yt" style="margin-top:0">
@@ -387,15 +402,6 @@ src="https://www.facebook.com/tr?id=1572188264779374&ev=PageView&noscript=1"/>
         <button data-yt="8p93eR_iKFE" data-n="4"><div class="im"><img src="img/yt_8p93eR_iKFE.jpg" alt="" loading="lazy"></div><small>개인회생과 채무조정, 뭐가 다를까?</small></button>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- 6. 1분 자가진단 -->
-<section class="dg" id="dg">
-  <div class="in">
-    <h2 class="h2">그럼 나는?<br><em>1분 자가진단</em></h2>
-    <p class="lead">이름도 번호도 없이, 결과부터 보여드려요.</p>
-    <div class="dgb" id="dgb"></div>
   </div>
 </section>
 
@@ -497,10 +503,11 @@ function calc(){
   inc.style.setProperty('--p',((m-100)/500*100)+'%');debt.style.setProperty('--p',(debt.value/debt.max*100)+'%');
   $('#incV').textContent=won(m);$('#famV').textContent=fam+'명';$('#debtV').textContent=eok(o.d);
   $('.stack').style.display=ok?'':'none';out.classList.toggle('bk',!ok);
-  if(o.kind==='파산')out.innerHTML='<p>생계비를 빼면</p><strong>갚을 돈이<br>남지 않습니다</strong><p class="tot">이런 경우엔 매달 갚는 회생보다<br><b>개인파산</b>을 먼저 검토합니다</p>';
-  else if(!ok)out.innerHTML='<p>이 조건으로 계산하면</p><strong>탕감은 어려울<br>수 있습니다</strong><p class="tot">3년 안에 다 갚을 수 있는 소득입니다.<br>월세나 병원비에 따라 달라질 수 있어요</p>';
+  const say=(a,b,c)=>{out.innerHTML='<p>'+a+'</p><strong>'+b+'</strong>';$('#tot').innerHTML=c};
+  if(o.kind==='파산')say('생계비를 빼면 갚을 돈이 남지 않아요','개인파산을<br>먼저 검토합니다','매달 나눠 갚는 회생이 어려운 소득이라<br><b>개인파산</b>이 되는지부터 봅니다');
+  else if(!ok)say('이 조건으로 계산하면','탕감은 어려울<br>수 있습니다','3년 안에 다 갚을 수 있는 소득입니다.<br>월세나 병원비에 따라 달라질 수 있어요');
   else{
-    if(!$('#pay'))out.innerHTML='<p>예상 탕감 금액</p><strong id="pay"></strong><span class="pct" id="pct"></span><p class="tot" id="tot"></p>';
+    if(!$('#pay'))out.innerHTML='<p>예상 탕감 금액</p><strong id="pay"></strong><span class="pct" id="pct"></span>';
     countTo($('#pay'),o.cut);$('#pct').textContent='약 '+o.pct+'% 탕감';
     $('#tot').innerHTML='매달 <b>약 '+won(o.pay)+'</b>씩 3년, 모두 '+eok(o.tot)+'<br>갚고 남은 빚은 면책을 신청합니다';
     const w=o.tot/o.d*100;$('#lv').style.flexBasis=w+'%';$('#lv').style.padding=w<34?'0':'';$('#lv').textContent=w<34?'':eok(o.tot);
@@ -511,6 +518,8 @@ function countTo(el,to){const from=+el.dataset.v||0,t0=performance.now();el.data
 function calcTouch(){calc();if(!calcUsed){calcUsed=true;visit.calc()}if(dgStep===0)dgDraw()}
 inc.addEventListener('input',calcTouch);debt.addEventListener('input',calcTouch);
 $$('#fam button').forEach(b=>b.addEventListener('click',()=>{$$('#fam button').forEach(x=>x.classList.toggle('on',x===b));fam=+b.dataset.n;calcTouch()}));
+
+$('#cGo').addEventListener('click',()=>$('#dg').scrollIntoView({behavior:'smooth'}));
 
 /* ── 상담 사례: 고르면 답 공개 ── */
 $$('.qz .pk button').forEach(b=>b.addEventListener('click',()=>{const it=b.closest('.it');it.classList.add('open');visit.cs(it.dataset.case)}));
@@ -621,7 +630,8 @@ const visit=(()=>{
     device:/Mobi|Android|iPhone|iPod/i.test(navigator.userAgent)?'모바일':'PC',...utm()};
   // 화면이 실제로 보이는 동안만 시간을 셈
   let since=document.visibilityState==='visible'?Date.now():0,acc=0,later;
-  const secs=$$('section'),secT=secs.map(()=>0);
+  // 시트·어드민의 구간 번호 순서. 화면 순서와 달라도 됨
+  const secs=['.top','#calc','.talk','.qz','.vids','#dg','#apply'].map($),secT=secs.map(()=>0);
   function post(){
     v.dwell=Math.min(1800,Math.round((acc+(since?Date.now()-since:0))/1000));v.secs=secT.join('|');
     const body='visit:'+JSON.stringify(v);let ok=false;
@@ -638,7 +648,9 @@ const visit=(()=>{
   // 화면 가운데에 걸린 구간을 1초마다 셈
   setInterval(()=>{
     if(document.visibilityState!=='visible')return;
-    let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<=innerHeight*.5)k=i});
+    let k=0,y0=-1e9;secs.forEach((s,i)=>{const y=s.getBoundingClientRect().top;if(y<=innerHeight*.5&&y>y0){k=i;y0=y}});
+    // 계산기가 첫 화면에 같이 보이므로, 움직이거나 내려봐야 계산기를 본 걸로 침
+    if(k===1&&scrollY<60&&!v.calc)k=0;
     v.last=k;if(secT[k]<1800)secT[k]++;
   },1000);
   // 어느 칸까지 채웠는지만 기록: o 시작 · n 이름 · p 연락처 · c 상담분야 · m 남기고 싶은 말 · s 버튼 · x 추가 질문 확인
