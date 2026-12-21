@@ -323,8 +323,8 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
   });
 
   // ---------- 방문 통계 ----------
-  var visits = null, SECS = ['첫 화면','탕감 계산기','공감 글','상담 사례','상담 영상','자가진단','신청서'];
-  var YT = ['퇴직금도 뺏길까','월급 적어도 가능','남친 대신 대출','회생·채무조정','사례 65세','사례 치킨집','사례 호프집'];
+  var visits = null, SECS = ['첫 화면','대표변호사','이런 상황인가요','실제 사례','회생·파산 알아보기','자가진단','영민 소개','여섯 단계','질문','신청서'];
+  var YT = [['방송 출연',1],['사례 호프집',7],['사례 PC방',2],['사례 65세',5],['사례 치킨집',6]];
   document.querySelectorAll('.nav button').forEach(function(b){
     b.addEventListener('click', function(){
       document.querySelectorAll('.nav button').forEach(function(x){ x.classList.toggle('on', x===b); });
@@ -339,6 +339,8 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     var r = await api('stats', { days:31 });
     if(!r.ok){ $('vNote').textContent = ERR[r.error] || '불러오기 실패'; return; }
     visits = r.rows || [];
+    // 10구간 랜딩은 맨 앞 숫자가 마지막에 본 구간 번호
+    visits.forEach(function(v){ var p=String(v.secs).split('|'); v.now=p.length===SECS.length+1; if(v.now) v.out=SECS[+p[0]]||SECS[0]; });
     var keep=$('vCamp').value, camps=Array.from(new Set(visits.map(function(v){ return v.camp; }).filter(Boolean))).sort();
     $('vCamp').innerHTML='<option value="">캠페인 전체</option>'+camps.map(function(c){ return '<option>'+esc(c)+'</option>'; }).join('');
     $('vCamp').value = camps.indexOf(keep)>=0 ? keep : '';
@@ -352,7 +354,7 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
   function mid(l){ if(!l.length) return 0; var s=l.slice().sort(function(x,y){ return x-y; }), m=s.length>>1; return s.length%2 ? s[m] : (s[m-1]+s[m])/2; }
   function bars(list,n){ return list.map(function(b){ return '<div class="r'+(b[2]?' key':'')+'"><span>'+b[0]+'</span><div class="t"><i style="width:'+pct(b[1],n)+'%"></i></div><b>'+pct(b[1],n)+'%<small>'+b[1]+'회</small></b></div>'; }).join(''); }
   function none(n){ return '<tr><td class="no" colspan="'+n+'">이 기간에 방문 기록이 없어요</td></tr>'; }
-  function secT(v,i){ return Number(String(v.secs).split('|')[i]) || 0; }
+  function secT(v,i){ return Number(String(v.secs).split('|')[i+1]) || 0; }
   function kday(ms){ return new Date(ms+9*3600e3).toISOString().slice(0,10); }
 
   function drawVisits(){
@@ -362,8 +364,8 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     var W=L.filter(function(v){ return v.lead; }), O=L.filter(function(v){ return !v.lead; });
     var cnt=function(l,f){ return l.filter(f).length; };
     var by=function(s){ return cnt(W,function(v){ return v.lead===s; }); };
-    // 새 구성(7구간)으로 기록된 방문만 구간 통계에 씀
-    var N=L.filter(function(v){ return String(v.secs).split('|').length===SECS.length; }), NO=N.filter(function(v){ return !v.lead; });
+    // 새 구성(10구간)으로 기록된 방문만 구간 통계에 씀
+    var N=L.filter(function(v){ return v.now; }), NO=N.filter(function(v){ return !v.lead; });
 
     $('vNote').textContent = n ? '방문 '+n+'회 · 모바일 '+pct(cnt(L,function(v){ return v.dev==='모바일'; }),n)+'%' : '이 기간에 방문 기록이 없어요. 새 버전을 올린 뒤부터 쌓여요.';
     $('kUsers').textContent = new Set(L.map(function(v){ return v.u; })).size+'명';
@@ -379,7 +381,7 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     var ex=SECS.map(function(s){ return cnt(NO,function(v){ return v.out===s; }); }), worst=Math.max.apply(null,ex);
     $('secSay').innerHTML = (worst>0 ? '가장 많이 나간 곳은 <b>'+SECS[ex.indexOf(worst)]+'</b>이에요. 신청 안 한 방문의 '+pct(worst,NO.length)+'%가 여기서 나갔어요.' : '')+
       (N.length<n ? '<br><small style="color:var(--sub)">옛 구성으로 기록된 '+(n-N.length)+'회는 뺐어요.</small>' : '');
-    $('secRows').innerHTML = N.length ? [0,3,2,4,5,6].concat(N.some(function(v){ return secT(v,1)>0; })?[1]:[]).map(function(i){ var s=SECS[i]+(i===1?' (지금은 뺌)':'');  // 화면에 나오는 순서
+    $('secRows').innerHTML = N.length ? SECS.map(function(s,i){
       var saw=N.filter(function(v){ return secT(v,i)>0 || v.out===SECS[i]; });
       return '<tr><td>'+s+'</td><td>'+pct(saw.length,N.length)+'%<small>'+saw.length+'회</small></td><td>'+(saw.length?dur(mid(saw.map(function(v){ return secT(v,i); }))):'-')+
         '</td><td'+(ex[i]===worst&&worst?' class="w"':'')+'>'+pct(ex[i],NO.length)+'%<small>'+ex[i]+'회</small></td></tr>';
@@ -403,8 +405,8 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     $('formWhy').innerHTML = why(seen.filter(has('f','o')),'fl').replace('상담분야','빚 금액');
 
     // 영상
-    var V=N.filter(function(v){ return secT(v,3)>0 || secT(v,4)>0 || v.yt; });
-    $('ytBars').innerHTML = bars([['하나라도 재생',cnt(V,function(v){ return v.yt; }),1]].concat(YT.map(function(t,i){ return [t,cnt(V,has('yt',String(i+1)))]; })),V.length);
+    var V=N.filter(function(v){ return secT(v,1)>0 || secT(v,3)>0 || v.yt; });
+    $('ytBars').innerHTML = bars([['하나라도 재생',cnt(V,function(v){ return v.yt; }),1]].concat(YT.map(function(t){ return [t[0],cnt(V,has('yt',String(t[1])))]; })),V.length);
 
     $('cmpRows').innerHTML = n ? [['신청함',W],['안 함',O]].map(function(x){ var l=x[1]; return '<tr><td>'+x[0]+'</td><td>'+l.length+'회</td><td>'+(l.length?dur(mid(l.map(function(v){ return v.d; }))):'-')+'</td><td>'+(l.length?Math.round(mid(l.map(function(v){ return v.s; })))+'%':'-')+'</td></tr>'; }).join('') : none(4);
 
