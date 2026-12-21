@@ -183,7 +183,7 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     <div class="flt">
       <input id="q" placeholder="이름 · 연락처 · 메모 검색">
       <select id="period"><option value="all">전체 기간</option><option value="today">오늘</option><option value="7">최근 7일</option><option value="30">최근 30일</option></select>
-      <select id="fField"><option value="">상담분야 전체</option><option>개인회생</option><option>개인파산</option><option value="none">분야 미선택</option></select>
+      <select id="fField"><option value="">상담분야 전체</option><option>개인회생</option><option>개인파산</option><option>상담 후 결정</option><option value="none">분야 미선택</option></select>
     </div>
     <div class="tabs" id="tabs"></div>
     <p class="cnt" id="cnt"></p>
@@ -379,13 +379,13 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     var ex=SECS.map(function(s){ return cnt(NO,function(v){ return v.out===s; }); }), worst=Math.max.apply(null,ex);
     $('secSay').innerHTML = (worst>0 ? '가장 많이 나간 곳은 <b>'+SECS[ex.indexOf(worst)]+'</b>이에요. 신청 안 한 방문의 '+pct(worst,NO.length)+'%가 여기서 나갔어요.' : '')+
       (N.length<n ? '<br><small style="color:var(--sub)">옛 구성으로 기록된 '+(n-N.length)+'회는 뺐어요.</small>' : '');
-    $('secRows').innerHTML = N.length ? [0,1,5,2,3,4,6].map(function(i){ var s=SECS[i];  // 화면에 나오는 순서
-      var saw=N.filter(function(v){ return secT(v,i)>0 || v.out===s; });
+    $('secRows').innerHTML = N.length ? [0,3,2,4,5,6].concat(N.some(function(v){ return secT(v,1)>0; })?[1]:[]).map(function(i){ var s=SECS[i]+(i===1?' (지금은 뺌)':'');  // 화면에 나오는 순서
+      var saw=N.filter(function(v){ return secT(v,i)>0 || v.out===SECS[i]; });
       return '<tr><td>'+s+'</td><td>'+pct(saw.length,N.length)+'%<small>'+saw.length+'회</small></td><td>'+(saw.length?dur(mid(saw.map(function(v){ return secT(v,i); }))):'-')+
         '</td><td'+(ex[i]===worst&&worst?' class="w"':'')+'>'+pct(ex[i],NO.length)+'%<small>'+ex[i]+'회</small></td></tr>';
     }).join('') : none(4);
     var hasN=function(v,k){ return String(v[k]||'')!==''; };
-    $('playBars').innerHTML = bars([['계산기 움직임',cnt(N,function(v){ return v.calc; })],['사례 답 열어봄',cnt(N,function(v){ return hasN(v,'cs'); })],['영상 재생',cnt(N,function(v){ return v.yt; })],['진단 시작',cnt(N,function(v){ return hasN(v,'dq'); })],['진단 끝까지',cnt(N,function(v){ return v.dq==='결과까지'; })],['진단 후 신청',cnt(N,function(v){ return v.lead==='자가진단'; }),1]],N.length);
+    $('playBars').innerHTML = bars([['계산기 움직임',cnt(N,function(v){ return v.calc; })],['사례 답 열어봄',cnt(N,function(v){ return hasN(v,'cs'); })],['영상 재생',cnt(N,function(v){ return v.yt; })],['진단 시작',cnt(N,function(v){ return hasN(v,'dq'); })],['진단 끝까지',cnt(N,function(v){ return v.dq==='결과까지'; })],['진단 후 신청',cnt(N,function(v){ return v.lead==='자가진단'; }),1]].filter(function(b){ return b[1]||!/계산기|사례 답/.test(b[0]); }),N.length)  // 지금 랜딩에 없는 항목은 기록이 있을 때만;
 
     // 스크롤·체류
     var seen=L.filter(function(v){ return v.form || v.f; });
@@ -399,8 +399,8 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     var Q=L.filter(function(v){ return v.q; });
     $('quickBars').innerHTML = bars([['입력 시작',Q.length],['이름',cnt(Q,has('q','n'))],['연락처',cnt(Q,has('q','p'))],['신청 버튼',cnt(Q,has('q','s'))],['신청 완료',cnt(Q,function(v){ return v.lead==='하단 바'; }),1],['추가 질문 확인',cnt(Q,has('q','x'))]],Q.length);
     $('quickWhy').innerHTML = why(Q,'ql');
-    $('formBars').innerHTML = bars([['신청서 봄',seen.length],['입력 시작',cnt(seen,has('f','o'))],['이름',cnt(seen,has('f','n'))],['연락처',cnt(seen,has('f','p'))],['상담분야',cnt(seen,has('f','c'))],['신청 버튼',cnt(seen,has('f','s'))],['신청 완료',cnt(seen,function(v){ return v.lead==='신청서'; }),1]],seen.length);
-    $('formWhy').innerHTML = why(seen.filter(has('f','o')),'fl');
+    $('formBars').innerHTML = bars([['신청서 봄',seen.length],['1. 빚 금액 고름',cnt(seen,has('f','c'))],['2. 이름',cnt(seen,has('f','n'))],['연락처',cnt(seen,has('f','p'))],['신청 버튼',cnt(seen,has('f','s'))],['신청 완료',cnt(seen,function(v){ return v.lead==='신청서'; }),1],['3. 상담 종류 고름',cnt(seen,has('f','x'))],['4. 남기고 싶은 말 적음',cnt(seen,has('f','m'))]],seen.length);
+    $('formWhy').innerHTML = why(seen.filter(has('f','o')),'fl').replace('상담분야','빚 금액');
 
     // 영상
     var V=N.filter(function(v){ return secT(v,3)>0 || secT(v,4)>0 || v.yt; });
