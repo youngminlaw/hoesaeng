@@ -410,6 +410,16 @@ body{max-width:480px;margin:0 auto;box-shadow:0 0 0 100vmax #e9e4da;clip-path:in
 @media(max-height:700px){.hm{padding:10px 0 12px}.hm p{font-size:min(7.9vw,30px);line-height:1.22}.hm span{margin-top:6px;font-size:min(4.4vw,16.5px);line-height:1.36}}
 .hr2 h1{font-size:min(12vw,58px);line-height:1.14}.hr2 h1 em{display:block;font-size:min(8.9vw,43px);line-height:1.24}
 @media(max-height:700px){.hr2 h1{font-size:min(11.2vw,41px)}.hr2 h1 em{font-size:min(8.9vw,34px);line-height:1.2}}
+/* 첫 화면은 변호사 사진까지, 다음 구간은 밝은 바탕으로 구분 */
+.top.hr2{min-height:0;padding-bottom:0}
+.hr2 .hp{margin-top:12px}.hr2 .hp img{height:128%;top:-4%}.hr2 .hp p{padding:60px 0 18px}
+.s2{background:var(--ivory);color:var(--navy);padding:52px 22px 56px;text-align:center}
+.s2 .hm{padding:0;border-top:0}.s2 .hm b{color:var(--amber-d)}.s2 .hm span{margin-top:14px;font-size:min(5vw,20px);color:#4b5563}
+.s2 .hm p{font-size:min(8.4vw,36px)}
+.s2 .ha{margin-top:32px;padding:20px 16px 14px;box-shadow:0 10px 30px -10px rgba(15,28,46,.22)}
+.s2 .ha h2{font-size:21px;margin-bottom:12px}.s2 .ha button{height:54px;font-size:17.5px}
+@media(max-height:780px){.hf{padding-top:18px}.hr2 .hk{font-size:15px}.hr2 .hk b{display:block;margin:1px 0 0;font-size:19px}.hr2 h1{margin-top:10px}.hr2 .hs{margin-top:9px}.hr2 .hp p{padding:46px 0 13px}}
+@media(max-height:600px){.hr2 .hk b{display:inline;margin-left:6px;font-size:16px}}
 </style>
 <!-- Facebook Pixel Code -->
 <script>
@@ -444,8 +454,12 @@ document.addEventListener('error',function(e){var m=e.target;if(m.tagName!=='IMG
   <h1>상담 한 번으로<em>수천만원의 빚이 사라집니다.</em></h1>
   <p class="hs">법이 정한 만큼만 갚고<br>남은 빚은 면책받는 제도가 있습니다</p>
   <div class="hp"><img src="img/park_hero.webp" alt="박희영 대표변호사"><p><b>박희영</b> 대표변호사</p></div>
-  <div class="hm"><p>혼자 버티던 시간을 끝낼<br><b>첫 번째 상담</b>을 시작해 보세요.</p><span>지긋지긋한 독촉 전화에서 벗어나<br>일상을 다시 시작할 수 있습니다.</span></div>
   </div>
+</section>
+
+<!-- 상담 권유 + 빚 금액 고르기 -->
+<section class="s2">
+  <div class="hm"><p>혼자 버티던 시간을 끝낼<br><b>첫 번째 상담</b>을 시작해 보세요.</p><span>지긋지긋한 독촉 전화에서 벗어나<br>일상을 다시 시작할 수 있습니다.</span></div>
   <div class="ha" id="tGo"><h2>빚이 모두 얼마쯤 되나요?</h2>
     <div><button type="button">3천만 원 미만</button><button type="button">3천만~5천만 원</button><button type="button">5천만~1억 원</button><button type="button">1억 원 이상</button></div>
     <p>누르면 1분 자가진단이 시작됩니다</p></div>
@@ -642,7 +656,7 @@ $$('[data-tabs] button').forEach(b=>b.addEventListener('click',()=>{
   else $$('.pn').forEach(p=>p.hidden=p.dataset.p!==b.dataset.t);
 }));
 // 첫 화면 높이 = 보이는 화면 - 하단 바. 키보드가 올라와도 그대로, 폭이 바뀔 때만 다시 잼
-{let w=0;const f=()=>{if(innerWidth===w)return;w=innerWidth;document.documentElement.style.setProperty('--fh',innerHeight-$('#qbar').offsetHeight+'px')};f();addEventListener('resize',f)}
+{let w=0;const f=()=>{if(innerWidth===w)return;w=innerWidth;document.documentElement.style.setProperty('--fh',innerHeight-$('#qbar').offsetHeight+1+'px')};f();addEventListener('resize',f)}
 // 첫 화면에서 고른 빚 금액: 진단은 다음 질문부터, 신청서·추가 질문에도 같은 답을 채움
 let hDebt='';
 $$('#tGo button').forEach((b,i)=>b.addEventListener('click',()=>{
