@@ -3,426 +3,94 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<!-- 새 구성 시안: 디에이·장안의 흐름을 참고하고 글·사진·숫자는 영민 것 -->
-<title>개인회생 · 파산 비밀보장 무료 상담 | 법무법인 영민</title>
-<meta name="description" content="대한변협 등록 도산 전문 박희영 대표변호사가 직접 확인하는 개인회생 · 파산 비밀보장 무료 상담.">
+<title>내 빚, 얼마까지 탕감받을 수 있을까? | 법무법인 영민</title>
+<meta name="description" content="질문 3개로 내 탕감금액을 조회해 보세요. 개인회생 · 파산 비밀보장 무료 상담, 법무법인 영민.">
 <link rel="icon" href="img/favicon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-:root{
-  --navy:#0f1c2e; --navy2:#172a44; --navy3:#22395a;
-  --ivory:#f7f4ee; --ivory2:#efe9de; --white:#fffdf9;
-  --ink:#191c22; --sub:#666a73; --line:#e2dcd0;
-  --amber:#f2b134; --amber2:#f2b134; --amber-d:#c98a12;
-}
+:root{--navy:#0f1c2e;--navy2:#172a44;--ivory:#f7f4ee;--white:#fffdf9;--ink:#191c22;--sub:#666a73;--line:#e2dcd0;--amber:#f2b134;--amber-d:#b87a08}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--ivory);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif;font-size:17px;line-height:1.65;letter-spacing:-.02em;word-break:keep-all;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%}
-button{font-family:inherit;cursor:pointer}
-a{color:inherit}
-.in{max-width:1160px;margin:0 auto;padding:0 22px}
-.h2{margin:0;font-size:clamp(30px,7.4vw,50px);line-height:1.28;font-weight:800;letter-spacing:-.055em}
-.h2 em{font-style:normal;color:var(--amber-d)}
-.dark .h2 em{color:var(--amber)}
-.lead{margin:16px 0 0;font-size:clamp(17px,2vw,19px);color:var(--sub)}
-.dark .lead{color:rgba(255,255,255,.66)}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:440px;height:64px;border:0;border-radius:14px;background:var(--amber);color:var(--navy);font-size:19px;font-weight:800;letter-spacing:-.04em;text-decoration:none;box-shadow:0 10px 24px -10px rgba(246,177,60,.7)}
-.btn.navy{background:var(--navy);color:#fff;box-shadow:0 10px 24px -12px rgba(15,28,46,.6)}
-.btn i{width:9px;height:9px;border-top:2.5px solid currentColor;border-right:2.5px solid currentColor;transform:rotate(45deg)}
-.center{text-align:center}
-.center .btn{margin-left:auto;margin-right:auto}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip;background:var(--navy);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif;font-size:17px;line-height:1.6;letter-spacing:-.02em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+button,input{font-family:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+h1,h2,h3,p,ul,dl,dd,dt{margin:0;padding:0}
+main,footer .in{max-width:480px;margin:0 auto}
 
-/* 공감 */
-.talk{background:var(--ivory);padding:16px 0 76px}
-.talk .grid{display:grid;grid-template-columns:1fr;gap:22px;align-items:center}
-.talk .q{margin:0;font-size:clamp(36px,9.4vw,60px);line-height:1.2;font-weight:800;letter-spacing:-.06em}
-.talk .q em{font-style:normal;color:var(--amber-d)}
-.talk p{margin:22px 0 0;font-size:clamp(18px,4.4vw,20px);line-height:1.75;color:#3b3f47}
-.talk p.last{padding:18px 20px;background:var(--white);border-radius:14px;color:var(--navy);font-weight:700}
-.talk figure{margin:0;border-radius:20px;overflow:hidden;position:relative}
-.talk figure img{width:100%;aspect-ratio:16/9;object-fit:cover;transform:scale(1.22)}
-.vids .h2{margin-bottom:6px}
+/* 한 단계 = 휴대폰 한 화면 */
+.pg{min-height:100vh;min-height:var(--fh,100svh);display:flex;flex-direction:column;padding:26px 22px 24px}
 
-/* 6 대표 변호사 */
-.lw{background:var(--navy);color:#fff;padding:90px 0 80px;overflow:hidden}
-.lw .grid{display:grid;grid-template-columns:1fr;gap:34px}
-.lw .pf{position:relative;max-width:420px}
-.lw .pf .main{border-radius:20px;overflow:hidden;background:#cfd0d2}
-.lw .pf .main img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 10%}
-.lw .pf .cert{position:absolute;right:-6px;bottom:-22px;width:42%;background:#fff;padding:7px;border-radius:6px;transform:rotate(5deg);box-shadow:0 18px 30px rgba(0,0,0,.45)}
-.lw .pf .cert small{display:block;text-align:center;font-size:11px;color:#555;margin-top:4px;font-weight:600}
-.lw blockquote{margin:0;font-size:clamp(25px,6.4vw,36px);line-height:1.42;font-weight:800;letter-spacing:-.05em}
-.lw blockquote em{font-style:normal;color:var(--amber)}
-.lw .from{margin:12px 0 0;font-size:15px;color:rgba(255,255,255,.55)}
-.lw .nm{margin:28px 0 0;font-size:24px;font-weight:800;letter-spacing:-.04em}
-.lw .nm span{font-size:15px;font-weight:600;color:var(--amber);margin-left:8px}
-.lw ul{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.15)}
-.lw li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:16px;color:rgba(255,255,255,.8)}
-.lw li b{color:#fff}
-.yt{margin-top:58px}
-.vids{padding:76px 0 70px}
-.yt h3{margin:0;font-size:24px;letter-spacing:-.05em}
-.yt p{margin:6px 0 0;color:rgba(255,255,255,.6);font-size:16px}
-.yt .row{display:grid;grid-auto-flow:column;grid-auto-columns:44%;gap:12px;overflow-x:auto;margin:22px -22px 0;padding:0 22px 8px;scroll-padding:0 22px;scroll-snap-type:x mandatory;scrollbar-width:none}
-.yt .row::-webkit-scrollbar{display:none}
-.yt button{border:0;padding:0;background:none;color:#fff;text-align:left;scroll-snap-align:start}
-.yt button .im{position:relative;border-radius:14px;overflow:hidden;background:#000}
-.yt img{width:100%;aspect-ratio:9/16;object-fit:cover}
-.yt button .im::after{content:"";position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='20'%3E%3Cpath d='M2 1l15 9-15 9z' fill='%23fff'/%3E%3C/svg%3E") 55% 50% no-repeat}
-.yt small{display:block;margin-top:9px;font-size:14.5px;line-height:1.4;font-weight:600}
+/* 첫 화면 */
+#home{color:#fff;justify-content:center;padding-bottom:44px}
+.br{text-align:center;font-size:15px;color:rgba(255,255,255,.75)}
+.br b{display:block;font-size:19px;color:#fff}
+#home h1{margin:22px -8px 0;text-align:center;font-size:min(10.6vw,50px);line-height:1.22;font-weight:900;letter-spacing:-.065em}
+#home h1 em{font-style:normal;color:var(--amber)}
+.sheet{margin:34px 0 22px;background:var(--white);color:var(--ink);border-radius:6px;padding:8px 20px 18px}
+.sheet dl>div{display:flex;justify-content:space-between;align-items:center;padding:19px 0;border-bottom:1px solid var(--line);font-size:18px}
+.sheet dt{color:#4c5059}.sheet dd{font-weight:700;white-space:nowrap}
+.sheet .bl{display:inline-block;width:84px;height:1.5px;margin-right:6px;background:#a9a498;vertical-align:-3px}
+.sheet .tt{padding:22px 0 8px;text-align:center;font-size:18px;font-weight:700}
+.sheet .tt b{display:block;margin-top:4px;font-size:50px;line-height:1.15;font-weight:900;letter-spacing:-.05em;color:var(--amber-d)}
+.cta{flex:none;width:100%;height:66px;border:0;border-radius:12px;background:var(--amber);color:var(--navy);font-size:21px;font-weight:800;letter-spacing:-.045em}
+.cta:active{opacity:.85}
+#home small{display:block;margin-top:11px;text-align:center;font-size:14.5px;color:rgba(255,255,255,.72)}
 
-/* 9 마지막 신청 */
-.hook{background:var(--amber);color:var(--navy);padding:44px 0;text-align:center}
-.hook p{margin:0;font-size:clamp(26px,6.6vw,44px);font-weight:800;letter-spacing:-.055em;line-height:1.3}
-.hook small{display:block;margin-top:6px;font-size:clamp(16px,3.8vw,20px);font-weight:700;opacity:.75}
-.apply{background:var(--navy);color:#fff;padding:70px 0 90px}
-.apply .grid{display:grid;grid-template-columns:1fr;gap:34px}
-.apply .side .h2{font-size:clamp(28px,6.8vw,42px)}
-.apply .side ul{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid rgba(255,255,255,.15)}
-.apply .side li{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:16.5px;color:rgba(255,255,255,.82)}
-.apply .side li b{color:var(--amber);margin-right:8px}
-.fc{background:var(--white);color:var(--ink);border-radius:22px;padding:28px 22px 26px}
-.fc h3{margin:0;font-size:24px;letter-spacing:-.05em}
-.fc .fs{margin:4px 0 20px;font-size:15.5px;color:var(--sub)}
-.fc .lb{display:block;margin:0 0 9px;font-size:16px;font-weight:800}
-.fc .chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:20px}
-.fc .chips button{height:54px;border:2px solid var(--line);border-radius:12px;background:#fff;font-size:16.5px;font-weight:700;color:var(--ink)}
-.fc .chips button:nth-child(5),.qs .chips button:nth-child(5){grid-column:span 2}
-.fc .chips button.on{border-color:var(--navy);background:var(--navy);color:#fff}
-.fc input[type=text],.fc input[type=tel]{width:100%;height:58px;border:2px solid var(--line);border-radius:12px;padding:0 16px;font-family:inherit;font-size:17px;margin-bottom:10px;-webkit-appearance:none}
-.fc input:focus{outline:0;border-color:var(--navy)}
-.lb small{font-weight:500;color:var(--sub);font-size:.85em}
-.chk{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
-.chk label{display:flex;align-items:center;gap:10px;height:56px;padding:0 16px;border:2px solid var(--line);border-radius:12px;background:#fff;font-size:17px;font-weight:700;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}
-.chk input{width:22px;height:22px;margin:0;accent-color:var(--navy);flex:none}
-.chk label:has(input:checked){border-color:var(--navy);background:#eef1f6}
-.fc textarea,.qs textarea{display:block;width:100%;min-height:92px;border:2px solid var(--line);border-radius:12px;padding:14px 16px;font-family:inherit;font-size:16.5px;line-height:1.5;resize:vertical;margin:0 0 6px;-webkit-appearance:none}
-.fc textarea:focus,.qs textarea:focus{outline:0;border-color:var(--navy)}
-.ag{display:flex;align-items:center;gap:9px;margin:6px 0 16px;font-size:15px;color:var(--sub)}
-.ag input{width:20px;height:20px;accent-color:var(--navy);flex:none;margin:0}
+/* 질문 */
+#ask{background:var(--ivory)}
+.bar{display:flex;align-items:center;gap:12px;height:36px;font-size:15px;font-weight:600;color:var(--sub)}
+.bar button{border:0;background:none;padding:8px 6px 8px 0;font-size:15.5px;font-weight:600;color:var(--sub)}
+.bar div{flex:1;height:5px;border-radius:3px;background:#e0d9cb;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--navy);transition:width .25s}
+#ask h2{margin-top:auto;padding-top:14px;font-size:min(8.3vw,38px);line-height:1.28;font-weight:800;letter-spacing:-.055em}
+#ask .hp{margin-top:8px;font-size:16px;color:var(--sub)}
+.op{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0 auto}
+.op button{min-height:66px;border:1.5px solid #d9d2c3;border-radius:10px;background:var(--white);color:var(--ink);font-size:min(4.7vw,19px);font-weight:700;letter-spacing:-.045em}
+.op button:last-child:nth-child(odd){grid-column:1/-1}
+.op.one{grid-template-columns:1fr}.op.one button{min-height:60px}
+.op button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* 결과 */
+#res{background:var(--ivory);padding-top:44px}
+#res .k{font-size:21px;font-weight:700}
+#res h2{font-size:min(8.2vw,38px);line-height:1.25;font-weight:800;letter-spacing:-.06em}
+#res h2 b{display:block;font-size:min(21vw,100px);line-height:1.1;font-weight:900;color:var(--amber-d);white-space:nowrap}
+#res.no h2{font-size:min(7.6vw,35px);line-height:1.32}
+#res.no h3{margin-top:26px;padding-top:0;border:0;color:var(--amber-d);font-size:min(6.6vw,30px)}
+#res .why{margin-top:10px;font-size:16.5px;line-height:1.55;color:#454952}
+#res h3{margin-top:34px;padding-top:26px;border-top:1.5px solid var(--navy);font-size:min(5.5vw,24px);line-height:1.36;font-weight:800;letter-spacing:-.05em}
+.fm{display:grid;grid-template-columns:1fr 1.35fr;gap:8px;margin-top:12px}
+.fm input{width:100%;height:54px;border:1.5px solid #cfc7b7;border-radius:10px;padding:0 13px;background:#fff;font-size:17px;color:var(--ink);-webkit-appearance:none}
+.fm input:focus{outline:0;border-color:var(--navy)}
+.ag{display:flex;align-items:center;gap:8px;margin:10px 0 12px;font-size:14.5px;color:var(--sub)}
+.ag input{width:19px;height:19px;margin:0;accent-color:var(--navy);flex:none}
 .ag button{margin-left:auto;border:0;background:none;font-size:14px;color:var(--sub);text-decoration:underline}
-.fc .btn{max-width:none}
-.err{min-height:20px;margin:8px 0 0;font-size:14.5px;color:#c4442f;text-align:center}
-footer{background:var(--navy2);color:#98a1af;font-size:13px;line-height:1.8;padding:30px 0 150px}
-footer b{color:#b3bac6;font-weight:600}
-footer a{color:#9aa3b1}
+.err{margin-top:8px;font-size:15px;color:#b9341f;text-align:center}.err:empty{display:none}
+.nt{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;line-height:1.65;color:var(--sub)}
+.re{align-self:center;margin-top:12px;border:0;background:none;padding:8px;font-size:15px;color:var(--sub);text-decoration:underline}
 
-/* 하단 고정 신청 바 */
-.qbar{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--navy);color:#fff;box-shadow:0 -8px 28px rgba(10,15,25,.3);padding:10px 10px calc(10px + env(safe-area-inset-bottom));transition:transform .3s}
-.qbar .in{padding:0;display:grid;grid-template-columns:1fr 1.25fr;grid-template-areas:"tt tt" "nm ph" "ag go";gap:7px 7px;align-items:center}
-.qbar .tt{grid-area:tt;margin:0 0 2px;font-size:15px;font-weight:700;letter-spacing:-.03em}
-.qbar .tt b{color:var(--amber)}
-.qbar input[type=text],.qbar input[type=tel]{height:46px;width:100%;border:0;border-radius:10px;padding:0 12px;font-family:inherit;font-size:16px;color:var(--ink);background:#fff;-webkit-appearance:none}
-.qbar #bNm{grid-area:nm}
-.qbar #bPh{grid-area:ph}
-.qbar .qag{grid-area:ag;display:flex;align-items:center;gap:6px;font-size:13px;color:rgba(255,255,255,.8)}
-.qbar .qag input{width:18px;height:18px;accent-color:var(--amber);margin:0;flex:none}
-.qbar .go{grid-area:go;height:48px;border:0;border-radius:10px;background:var(--amber);color:var(--navy);font-size:17.5px;font-weight:800;letter-spacing:-.04em}
+footer{background:var(--navy2);color:#aab2bf;font-size:13px;line-height:1.8;padding:26px 22px 40px}
+footer b{color:#c8ced8;font-weight:600}footer a{color:#b6bdc9}
 
-/* 추가 질문 시트 (하단 바 신청 뒤) */
-.qs{position:fixed;inset:0;z-index:55;display:none}
-.qs.on{display:block}
-.qs .dim{position:absolute;inset:0;background:rgba(8,12,20,.6)}
-.qs .sh{position:absolute;left:0;right:0;bottom:0;max-width:540px;margin:0 auto;background:var(--white);border-radius:20px 20px 0 0;padding:28px 22px calc(24px + env(safe-area-inset-bottom));animation:up .3s cubic-bezier(.2,.8,.2,1)}
-@keyframes up{from{transform:translateY(100%)}to{transform:none}}
-.qs .ok{margin:0;font-size:15.5px;font-weight:700;color:#2f7a4d}
-.qs h3{margin:8px 0 4px;font-size:24px;line-height:1.35;letter-spacing:-.05em}
-.qs .s{margin:0 0 16px;font-size:15.5px;color:var(--sub)}
-.qs .lb{margin:16px 0 8px;font-size:16px;font-weight:800}
-.qs .chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.qs .chips button{height:52px;border:2px solid var(--line);border-radius:12px;background:#fff;font-size:16px;font-weight:700;color:var(--ink)}
-.qs .chips button.on{border-color:var(--navy);background:var(--navy);color:#fff}
-.qs .btn{max-width:none;margin-top:20px}
-
-/* 영상·약관 창 */
-.pop{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;padding:20px}
-.pop.on{display:flex}
-.pop .vw{position:relative;width:min(74vw,calc(62vh*9/16));animation:pin .22s ease-out}
-@keyframes pin{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
-.pop .v{width:100%;aspect-ratio:9/16;background:#000;border-radius:16px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.5)}
-.pop .vw .x{position:absolute;top:-48px;right:-4px}
-.pop .vw p{margin:12px 0 0;text-align:center;font-size:13.5px;color:rgba(255,255,255,.6)}
-.pop iframe{width:100%;height:100%;border:0}
+.pop{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;padding:20px}.pop.on{display:flex}
 .pop .x{position:absolute;top:12px;right:14px;width:44px;height:44px;background:none;border:0;color:#fff;font-size:32px}
-.pop .doc{background:#fff;max-width:520px;max-height:80vh;overflow:auto;padding:26px 22px;border-radius:16px;font-size:15px;color:#333}
-.pop .doc h5{margin:0 0 10px;font-size:18px}
+.doc{background:#fff;max-width:440px;max-height:80vh;overflow:auto;padding:26px 22px;border-radius:12px;font-size:15px;color:#333}.doc h5{margin:0 0 10px;font-size:18px}
 
-/* 움직임 */
-.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
-.js .rv.on{opacity:1;transform:none}
-
-/* PC */
-
-@media(max-width:360px){
-  .vsx{grid-template-columns:58px 1fr 1.1fr}
-  .vsx > div{padding:14px 10px;font-size:15px}
+@media(max-height:740px){
+  #home{padding-top:16px;padding-bottom:24px}#home h1{margin-top:14px}.sheet{margin:24px 0 18px}.br{font-size:14px}.br b{font-size:17px}
+  .sheet{padding:3px 18px 12px}.sheet dl>div{padding:13px 0;font-size:16.5px}.sheet .tt{padding:14px 0 4px;font-size:16.5px}.sheet .tt b{font-size:40px}
+  .cta{height:58px}#home small{margin-top:8px;font-size:14px}
+  .pg{padding-top:14px;padding-bottom:16px}.op{gap:8px;margin-top:16px}.op button{min-height:56px}.op.one button{min-height:50px}#ask .hp{margin-top:5px;font-size:15px}
 }
-
-body{max-width:480px;margin:0 auto;box-shadow:0 0 0 100vmax #e9e4da;clip-path:inset(0 -100vmax)}
-.qbar{max-width:480px;margin:0 auto}
-/* v6 첫 화면 + 약력 (같은 남색으로 이어짐) */
-.top{color:#fff;background:var(--navy);min-height:calc(100svh - 150px);padding:20px 22px 22px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;text-align:center}
-.top .br{display:flex;align-items:center;justify-content:center;gap:11px;text-align:left}
-.top .br i{width:50px;height:50px;flex:none;border-radius:50%;background:#2b3f5e url(img/park_cut.webp) 50% 4%/128% auto no-repeat}
-.top .br p{margin:0;font-size:14.5px;line-height:1.4;letter-spacing:-.04em;color:rgba(255,255,255,.75)}
-.top .br b{display:block;font-size:18px;font-weight:800;color:#fff}
-.top h1{margin:0;font-size:clamp(38px,12.4vw,58px);font-weight:900;letter-spacing:-.07em;line-height:1.16;white-space:nowrap}
-.top h1 em{font-style:normal;color:var(--amber)}
-.top{position:relative;overflow:hidden}
-.top::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(15,28,46,.86),rgba(15,28,46,.78) 45%,var(--navy) 96%),url(img/office_main2.jpg) 50% 50%/auto 128% no-repeat}
-.top>*{position:relative}
-.top .cd{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 -8px}
-.top .cd div{background:#fffdf8;color:var(--navy);border-radius:12px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.4);transform:rotate(-3deg)}
-.top .cd div+div{transform:rotate(3deg)}
-.top .cd p{display:flex;justify-content:space-between;align-items:baseline;margin:0 12px;padding:7px 0;border-bottom:1px solid #dcd6ca;font-size:14.5px;line-height:1.4;letter-spacing:-.05em;color:#5b616c;white-space:nowrap}
-.top .cd p b{font-size:18px;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums}
-.top .cd p:first-child{padding-top:11px}
-.top .cd p:nth-child(3){border:0}
-.top .cd strong{display:block;padding:7px 0;background:#3a4a63;color:#fff;font-size:16.5px;font-weight:800;letter-spacing:-.04em}
-.top .cd div+div strong{background:var(--amber);color:var(--navy)}
-.top .cut p{margin:0;font-size:17px;font-weight:700;line-height:1.35;letter-spacing:-.04em}
-.top .cut b{display:block;font-size:clamp(46px,14.2vw,64px);font-weight:900;line-height:1.14;letter-spacing:-.07em;white-space:nowrap;color:var(--amber);font-variant-numeric:tabular-nums}
-.top .cut small{display:block;margin-top:3px;font-size:13px;letter-spacing:-.03em;color:rgba(255,255,255,.72)}
-.top .btn{max-width:none;height:64px;font-size:21px;flex:none}
-@media(max-height:700px){ /* 화면이 짧은 폰 */
-  .top{padding:10px 22px 12px;gap:6px}.top .br i{width:36px;height:36px}.top .br b{font-size:15.5px}.top .br p{font-size:12.5px}
-  .top h1{font-size:37px;line-height:1.12}.top .cd p{padding:3px 0;font-size:13.5px}.top .cd p b{font-size:16.5px}.top .cd p:first-child{padding-top:6px}.top .cd strong{padding:4px 0;font-size:15px}
-  .top .cut p{font-size:15px}.top .cut b{font-size:44px;line-height:1.08}.top .cut small{margin-top:0;font-size:12px}.top .btn{height:52px;font-size:19px}
+@media(max-height:620px){
+  .br b{display:inline;margin-left:5px;font-size:15px}#home h1{margin-top:6px;font-size:min(10vw,34px)}
+  .sheet dl>div{padding:11px 0;font-size:16px}.sheet .tt b{font-size:35px}.cta{height:52px;font-size:19px}
+  #ask h2{padding-top:4px;font-size:24px}.op button{min-height:48px}.op.one button{min-height:43px}
 }
-.prof{color:#fff;text-align:center;padding:34px 22px 70px;background:var(--navy)}
-.prof ul{list-style:none;margin:0 0 22px;padding:0}
-.prof ul:last-child{margin:0}
-.prof li{font-size:15.5px;line-height:1.95;font-weight:600;letter-spacing:-.05em;color:rgba(255,255,255,.88)}
-/* 상담 사례 */
-.qz{background:var(--ivory);padding:84px 0 70px}
-.qz .it{margin-top:34px;padding-top:24px;border-top:2px solid var(--ink)}
-.qz .it h3{margin:0;font-size:24px;line-height:1.36;font-weight:800;letter-spacing:-.055em}
-.qz dl{margin:14px 0 0;display:grid;grid-template-columns:76px 1fr;gap:5px 12px;font-size:17px;line-height:1.5}
-.qz dt{color:var(--sub)}
-.qz dd{margin:0;font-weight:700}
-.qz .ask{margin:20px 0 12px;font-size:20px;font-weight:800;letter-spacing:-.045em;color:var(--amber-d)}
-.qz .an{background:var(--navy);color:#fff;border-radius:16px;overflow:hidden}
-.qz .an .tx{padding:22px 20px 20px}
-.qz .an small{font-size:15px;color:rgba(255,255,255,.66)}
-.qz .an strong{display:block;margin:2px 0 0;font-size:26px;line-height:1.35;font-weight:800;letter-spacing:-.055em;color:var(--amber)}
-.qz .an p{margin:10px 0 0;font-size:17px;line-height:1.65;color:rgba(255,255,255,.88)}
-.qz .an button{position:relative;display:block;width:100%;border:0;padding:0;background:#000}
-.qz .an img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 25%}
-.qz .an button::after{content:"";position:absolute;left:50%;top:calc(50% - 28px);width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='32'%3E%3Cpath d='M3 2l24 14L3 30z' fill='%230f1c2e'/%3E%3C/svg%3E") 57% 50% no-repeat;box-shadow:0 6px 22px rgba(0,0,0,.45)}
-.qz .an button span{display:flex;align-items:center;justify-content:center;gap:8px;height:56px;background:var(--amber);color:var(--navy);font-size:18.5px;font-weight:800;letter-spacing:-.04em}
-.qz .an button small{font-size:15px;font-weight:700;color:var(--navy);opacity:.75}
-.qz .note{margin:26px 0 0;font-size:14px;line-height:1.6;color:var(--sub)}
-/* 1분 자가진단 */
-.dg{background:var(--ivory2);padding:64px 0 72px}
-.dgb{margin-top:26px;background:#fff;border-radius:20px;padding:24px 20px 22px;box-shadow:0 30px 60px -34px rgba(15,28,46,.5)}
-.dgb .pg{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:700;color:var(--sub)}
-.dgb .pg div{flex:1;height:7px;border-radius:7px;background:var(--ivory2);overflow:hidden}
-.dgb .pg i{display:block;height:100%;background:var(--navy);transition:width .3s}
-.dgb .pg button{border:0;background:none;padding:6px 0;font-size:15px;color:var(--sub);text-decoration:underline;text-underline-offset:3px}
-.dgb h3{margin:0;min-height:148px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:27px;line-height:1.36;font-weight:800;letter-spacing:-.055em}
-.dgb .yn{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.dgb .yn button{height:68px;border-radius:14px;border:2px solid var(--navy);background:#fff;color:var(--navy);font-size:21px;font-weight:800}
-.dgb .yn button:last-child{background:var(--navy);color:#fff}
-.dgb .yn button:active{transform:scale(.98)}
-.dgr small{font-size:15.5px;color:var(--sub)}
-.dgr strong{display:block;margin-top:2px;font-size:28px;line-height:1.34;font-weight:800;letter-spacing:-.06em;color:var(--navy)}
-.dgr .wy{margin:10px 0 0;font-size:17px;line-height:1.65;color:#3b3f47}
-.dgr .mo{margin:16px 0 0;padding:14px 16px;border-radius:12px;background:var(--navy);color:#fff;font-size:17px}
-.dgr .mo b{color:var(--amber);font-size:22px;letter-spacing:-.04em}
-.dgr h4{margin:22px 0 0;font-size:18px;letter-spacing:-.04em}
-.dgr ul{margin:8px 0 22px;padding:0 0 0 19px;font-size:16.5px;line-height:1.6;color:#3b3f47}
-.dgr li{margin:6px 0}
-.dgr input[type=text],.dgr input[type=tel]{width:100%;height:58px;border:2px solid var(--line);border-radius:12px;padding:0 16px;font-family:inherit;font-size:17px;margin-bottom:10px;-webkit-appearance:none}
-.dgr input:focus{outline:0;border-color:var(--navy)}
-.dgr .btn{max-width:none}
-.dgr .ag{margin:2px 0 14px}
-.dgr .re{display:block;margin:14px auto 0;border:0;background:none;color:var(--sub);font-size:15px;text-decoration:underline;text-underline-offset:3px}
-.dgr .tiny{margin:14px 0 0;font-size:13.5px;line-height:1.6;color:var(--sub)}
-/* v4 신청 (밝게) */
-.apply{background:var(--ivory);color:var(--ink);padding-top:84px}
-.apply .side li{color:#3b3f47;border-bottom-color:var(--line)}
-.apply .side ul{border-top-color:var(--ink)}
-.apply .side li b{color:var(--amber-d)}
-.fc{box-shadow:0 30px 60px -30px rgba(15,28,46,.45)}
-.fc{scroll-margin-top:12px}
-.fp{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:700;color:var(--sub)}
-.fp div{flex:1;height:7px;border-radius:7px;background:var(--ivory2);overflow:hidden}
-.fp i{display:block;height:100%;width:0;background:var(--navy);transition:width .3s}
-.fp button{border:0;background:none;padding:6px 0;font-family:inherit;font-size:15px;color:var(--sub);text-decoration:underline;text-underline-offset:3px}
-.fs1[hidden],.fp button[hidden]{display:none}
-.fs1 h3{margin:26px 0 22px;text-align:center;font-size:27px;line-height:1.36;font-weight:800;letter-spacing:-.055em}
-.fo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.fo button{height:68px;padding:0 4px;border-radius:14px;border:2px solid var(--navy);background:#fff;color:var(--navy);font-family:inherit;font-size:18px;font-weight:800;letter-spacing:-.05em}
-.fo button.on,.fo button:active{background:var(--navy);color:#fff}
-.fo.k3 button:last-child{grid-column:span 2}
-.fok{margin:18px 0 -10px;text-align:center;font-size:15.5px;font-weight:700;color:#2f7a4d;letter-spacing:-.04em}
-.fs1 textarea{min-height:120px}.fs1 textarea+.btn{margin-top:12px}
-.qs .sh{max-height:100%;overflow-y:auto}
-.qs .fo{gap:8px}.qs .fo button{height:52px;font-size:16.5px;border-color:var(--line);color:var(--ink)}
-.qs .fo button.on{border-color:var(--navy);color:#fff}
-.qs .fo.k3{grid-template-columns:repeat(3,1fr)}.qs .fo.k3 button:last-child{grid-column:auto}
-.qs textarea{min-height:74px}
-@media(max-height:700px){.qs .sh{padding-top:18px;padding-bottom:16px}.qs h3{font-size:21px;margin:4px 0 0}.qs .lb{margin:11px 0 6px}.qs .fo button{height:44px}.qs textarea{min-height:58px}.qs .btn{margin-top:10px;height:52px}}
-.fpk{margin:-10px 0 18px;text-align:center;font-size:16px;color:var(--sub)}
-
-
-/* 새 구성 */
-.top .hk{margin:0;font-size:16px;letter-spacing:-.04em;color:rgba(255,255,255,.72)}
-.top .hk b{display:block;font-size:20px;color:#fff}
-.ph{background:var(--navy2);color:#fff;padding:64px 0 60px;text-align:center}
-.ph .q{margin:0;font-size:30px;line-height:1.36;font-weight:800;letter-spacing:-.06em}
-.ph .q em{font-style:normal;color:var(--amber)}
-.ph .s{margin:12px 0 0;font-size:16.5px;color:rgba(255,255,255,.7)}
-.ph .pic{position:relative;margin:26px 0 0;background:linear-gradient(#22334d,#16243a);overflow:hidden}
-.ph .pic>img{width:88%;margin:0 auto 0 -3%;padding-top:18px}
-.ph figure{position:absolute;right:16px;bottom:20px;width:33%;margin:0;padding:6px;background:#fff;transform:rotate(4deg);box-shadow:0 14px 26px rgba(0,0,0,.45)}
-.ph figcaption{margin-top:5px;font-size:11.5px;line-height:1.35;font-weight:700;color:#444;letter-spacing:-.05em}
-.ph h2{margin:26px 0 0;text-align:left;font-size:30px;font-weight:800;letter-spacing:-.05em}
-.ph h2 small{font-size:17px;font-weight:600;color:rgba(255,255,255,.7)}
-.ph .bio{list-style:none;margin:12px 0 0;padding:0;text-align:left;font-size:17px;line-height:1.5;color:rgba(255,255,255,.8)}
-.ph .bio li{padding:10px 0;border-top:1px solid rgba(255,255,255,.14)}.ph .bio b{color:var(--amber)}
-.st{padding:80px 0 76px}
-.st .sl{list-style:none;margin:26px 0 0;padding:0}
-.st .sl li{padding:15px 0;border-bottom:1px solid var(--line);font-size:20px;line-height:1.4;font-weight:700;letter-spacing:-.05em}
-.st p.big{margin:34px 0 24px;font-size:20px;line-height:1.6;letter-spacing:-.045em}.st p.big b{font-size:26px;color:var(--navy);letter-spacing:-.06em}
-.st .btn,.sp .btn{max-width:none}
-.qz{background:var(--white)}
-.info{background:var(--ivory);padding:80px 0 72px}
-.tb{display:grid;grid-template-columns:1fr 1fr;margin-top:26px;border-bottom:2px solid var(--line)}
-.tb.t3{grid-template-columns:repeat(3,1fr)}
-.tb button{height:54px;margin-bottom:-2px;border:0;border-bottom:4px solid transparent;background:none;font-size:18.5px;font-weight:700;letter-spacing:-.05em;color:var(--sub)}
-.tb button.on{color:var(--navy);border-color:var(--navy);font-weight:800}
-.t3 button{font-size:17px}
-.pn[hidden]{display:none}
-.pn h3{margin:28px 0 0;font-size:20px;font-weight:800;letter-spacing:-.05em}
-.pn ul{list-style:none;margin:8px 0 0;padding:0;font-size:17px;line-height:1.55;letter-spacing:-.03em}
-.pn li{position:relative;padding:7px 0 7px 26px}
-.pn .ck li::before{content:"";position:absolute;left:3px;top:13px;width:13px;height:6px;border-left:3px solid var(--amber-d);border-bottom:3px solid var(--amber-d);transform:rotate(-45deg)}
-.pn .dt li::before{content:"";position:absolute;left:8px;top:18px;width:6px;height:6px;border-radius:50%;background:var(--navy)}
-.info .tt{margin:46px 0 14px;font-size:24px;font-weight:800;letter-spacing:-.055em}
-.cp{display:grid;grid-template-columns:62px 1fr 1fr;border-top:2px solid var(--ink);font-size:15.5px;line-height:1.5;letter-spacing:-.04em}
-.cp>*{margin:0;padding:13px 8px;border-bottom:1px solid var(--line)}
-.cp b{font-size:17px}.cp b:nth-child(2),.cp p:nth-child(3n+2){background:#fff;font-weight:700}
-.cp i{padding-left:0;font-style:normal;font-weight:700;color:var(--sub)}
-.info .note{margin:14px 0 0;font-size:14px;color:var(--sub)}
-.why{background:var(--navy);color:#fff;padding:80px 0 70px}.why .h2 em{color:var(--amber)}
-.why figure{margin:26px -22px 0}.why figure img{width:100%}
-.why dl{margin:30px 0 0}.why dt{font-size:22px;font-weight:800;letter-spacing:-.055em;line-height:1.4}
-.why dd{margin:6px 0 28px;font-size:17px;line-height:1.65;color:rgba(255,255,255,.75)}.why dd:last-child{margin-bottom:0}
-.vids{background:var(--navy2)}
-.sp{background:var(--white);padding:80px 0 72px}
-.sp ol{list-style:none;counter-reset:s;margin:30px 0 34px;padding:0}
-.sp li{counter-increment:s;position:relative;padding:0 0 24px 54px}
-.sp li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--amber);font-size:18px;font-weight:800;line-height:36px;text-align:center}
-.sp li:not(:last-child)::after{content:"";position:absolute;left:17px;top:40px;bottom:4px;width:2px;background:var(--line)}
-.sp li b{font-size:20px;letter-spacing:-.05em;line-height:36px}.sp li p{margin:2px 0 0;font-size:16.5px;line-height:1.6;color:#4a4f59}
-.fq{background:var(--ivory2);padding:80px 0 72px}
-.fq h2{margin-bottom:24px}
-.fq details{border-top:1px solid #d3ccbd}.fq details:last-child{border-bottom:1px solid #d3ccbd}
-.fq summary{position:relative;padding:19px 34px 19px 0;list-style:none;font-size:18.5px;font-weight:700;letter-spacing:-.05em;line-height:1.4;cursor:pointer}
-.fq summary::-webkit-details-marker{display:none}
-.fq summary::after{content:"";position:absolute;right:6px;top:24px;width:9px;height:9px;border-right:2.5px solid var(--navy);border-bottom:2.5px solid var(--navy);transform:rotate(45deg)}
-.fq [open] summary::after{transform:rotate(225deg);top:29px}
-.fq p{margin:0;padding:0 0 20px;font-size:16.5px;line-height:1.7;color:#4a4f59}
-.mp{background:var(--white);padding:70px 0 60px}
-.mp figure{margin:20px 0 0;border-radius:14px;overflow:hidden}.mp img{width:100%;aspect-ratio:16/9;object-fit:cover;transform:scale(1.22)}
-.mp dl{display:grid;grid-template-columns:78px 1fr;gap:14px 0;margin:22px 0 0;font-size:16.5px;line-height:1.5}
-.mp dt{font-weight:800}.mp dd{margin:0}.mp small{font-size:14.5px;color:var(--sub)}
-/* 첫 화면: 문구 → 버튼 → 변호사 사진 */
-.hr{min-height:0;justify-content:flex-start;gap:0;padding:26px 22px 24px}
-.hr .hk{font-size:15px}.hr .hk b{margin-bottom:1px}
-.hr h1{margin-top:18px;font-size:clamp(37px,10.9vw,50px);line-height:1.17}
-.hr h1 small{display:block;margin-bottom:2px;font-size:.66em;font-weight:800;color:rgba(255,255,255,.82);letter-spacing:-.06em}
-.hr h1 em{font-size:1.24em;font-variant-numeric:tabular-nums}
-.hr .hs{margin:14px 0 20px;font-size:18px;line-height:1.5;letter-spacing:-.045em;color:rgba(255,255,255,.75)}.hr .hs b{color:#fff}
-.hr .h1n{margin:12px 0 0;font-size:13px;letter-spacing:-.03em;color:rgba(255,255,255,.68)}
-.hr .hp{position:relative;margin:4px -22px 0;height:372px;overflow:hidden;background:radial-gradient(80% 60% at 50% 45%,rgba(120,150,200,.28),transparent)}
-.hr .hp img{width:330px;max-width:none;margin:0 auto;transform:translate(-8px,-32px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 17%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 17%,#000 88%,transparent)}
-.hr .hp p{position:absolute;left:0;right:0;bottom:0;margin:0;padding:60px 0 14px;background:linear-gradient(transparent,var(--navy) 78%);font-size:17px;color:rgba(255,255,255,.78)}
-.hr .hp b{font-size:25px;letter-spacing:-.04em;color:#fff}
-.hr .hn{display:grid;grid-template-columns:repeat(3,1fr);margin:6px -10px 0;border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18)}
-.hr .hn p{margin:0;padding:14px 4px;font-size:13.5px;line-height:1.4;letter-spacing:-.05em;color:rgba(255,255,255,.72)}.hr .hn p+p{border-left:1px solid rgba(255,255,255,.18)}
-.hr .hn b{display:block;font-size:21px;color:var(--amber);letter-spacing:-.06em}
-.hr .hc{margin-top:16px;font-size:13px;line-height:1.55;letter-spacing:-.03em;color:rgba(255,255,255,.62)}
-.ph .ct{display:grid;grid-template-columns:132px 1fr;gap:18px;align-items:center;margin-top:30px;text-align:left}
-.ph .ct img{background:#fff;padding:5px;transform:rotate(-2deg);box-shadow:0 14px 26px rgba(0,0,0,.4)}
-.ph .ct p{margin:0;font-size:18px;line-height:1.5;letter-spacing:-.045em}.ph .ct b{font-size:22px;color:var(--amber)}
-.ph .bio{margin-top:26px}
-@media(max-height:700px){.hr{padding-top:12px}.hr h1{margin-top:8px}.hr .hs{margin:8px 0 12px;font-size:16px}.hr .h1n{margin-top:8px;font-size:12.5px}.hr .hp{margin-top:0;height:300px}.hr .hp img{width:250px;transform:translate(-6px,-22px)}}
-/* 영상 한 개짜리 */
-.v1 button{position:relative;display:block;width:100%;border:0;padding:0;border-radius:16px;overflow:hidden;background:#000}
-.v1 img{width:100%;aspect-ratio:16/9;object-fit:cover}
-.v1 span{display:flex;align-items:center;justify-content:center;gap:8px;height:56px;background:var(--amber);color:var(--navy);font-size:18.5px;font-weight:800;letter-spacing:-.04em}
-.v1 small{font-size:15px;font-weight:700;opacity:.75}
-.v1 button::after{content:"";position:absolute;left:50%;top:calc(50% - 28px);width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;background:var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='32'%3E%3Cpath d='M3 2l24 14L3 30z' fill='%230f1c2e'/%3E%3C/svg%3E") 57% 50%/25px no-repeat;box-shadow:0 6px 22px rgba(0,0,0,.45)}
-.sy{background:var(--navy);color:#fff;padding:70px 0 72px;text-align:center}
-.sy p{margin:0;font-size:17px;color:rgba(255,255,255,.7)}
-.sy h2{margin:8px 0 28px;font-size:46px;line-height:1.2;font-weight:900;letter-spacing:-.07em;color:var(--amber)}
-.ph .tv{margin-top:34px;text-align:left}.ph .tv p{margin:0 0 14px;font-size:18px;line-height:1.5;letter-spacing:-.045em}.ph .tv p b{color:var(--amber)}
-.it img[src*="IihYnkUIj3g"]{object-fit:cover!important;object-position:50% 78%!important}
-/* 영민 소개 아이콘 */
-.wi{display:grid;grid-template-columns:repeat(6,1fr);gap:26px 0;margin:28px -8px 0;padding:0;list-style:none;text-align:center}
-.wi li{grid-column:span 2;margin:0;padding:0 2px}.wi li:nth-child(n+4){grid-column:span 3}
-.wi svg{display:block;width:44px;height:44px;margin:0 auto 10px;fill:none;stroke:var(--amber);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
-.wi b{display:block;font-size:18px;line-height:1.35;letter-spacing:-.05em;color:#fff}
-.wi span{display:block;margin-top:3px;font-size:14.5px;line-height:1.4;letter-spacing:-.05em;color:rgba(255,255,255,.7)}
-.why figure img{aspect-ratio:2/1!important;object-fit:cover}
-@media(max-width:374px){.wi span{font-size:13.5px;letter-spacing:-.06em}}
-/* 첫 화면: 한마디 → 빚 금액 고르기 → 변호사 */
-.hr2 .hk{font-size:15.5px;color:rgba(255,255,255,.78)}.hr2 .hk b{margin:1px 0 0;font-size:20px}
-.hr2 h1{margin:14px -10px 0;white-space:nowrap;font-size:min(11.1vw,53px);line-height:1.2;font-weight:900;letter-spacing:-.07em}
-.hr2 h1 em{font-size:1em}
-.hr2 .hs{margin:10px 0 16px;font-size:17px;line-height:1.5;color:rgba(255,255,255,.82)}
-.ha{background:#fffdf8;color:var(--navy);border-radius:16px;padding:16px 14px 12px;box-shadow:0 18px 40px -12px rgba(0,0,0,.55)}
-.ha h2{margin:0 0 12px;font-size:21px;font-weight:800;letter-spacing:-.05em}
-.ha div{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.ha button{height:54px;border:0;border-radius:11px;background:var(--navy);color:#fff;font-size:17.5px;font-weight:800;letter-spacing:-.05em}
-.ha button.on{background:var(--amber);color:var(--navy)}
-.ha p{margin:10px 0 0;font-size:13.5px;letter-spacing:-.03em;color:#6a7280}
-.hr2 .hp{margin-top:0}
-.hr2 .hn p{padding:15px 2px 14px;font-size:min(4.5vw,17px);font-weight:600;color:#fff;white-space:nowrap}.hr2 .hn b{margin-top:1px;font-size:min(8.6vw,33px);line-height:1.2;font-weight:900}.hr2 .hn p:last-child b{font-size:min(7.2vw,28px);line-height:1.415}
-.hx{margin-top:26px}.hx p{margin:0;font-size:15px;color:rgba(255,255,255,.7)}
-.hx strong{display:block;margin-top:6px;font-size:25px;line-height:1.3;font-weight:800;letter-spacing:-.055em}.hx em{display:inline-block;margin-top:2px;font-style:normal;font-size:min(13.6vw,62px);line-height:1.15;font-weight:900;letter-spacing:-.06em;color:var(--amber)}.hx span b{font-weight:800}
-.hx span{display:block;margin-top:6px;white-space:nowrap;font-size:min(16.5px,4.5vw);letter-spacing:-.04em}.hx small{display:block;margin-top:10px;font-size:13px;line-height:1.55;color:rgba(255,255,255,.62)}
-@media(max-height:700px){.hr2{padding-top:10px}.hr2 .hk{font-size:13.5px}.hr2 .hk b{display:inline;margin-left:6px;font-size:15px}.hr2 h1{margin-top:4px;font-size:min(11.1vw,40px);line-height:1.16}.hr2 .hs{margin:8px 0 12px;font-size:15px;line-height:1.4}.ha{padding:12px 12px 10px}.ha h2{margin-bottom:9px;font-size:18.5px}.ha button{height:46px;font-size:16.5px}.ha p{margin-top:7px;font-size:12.5px}}
-/* 첫 화면(.hf): 하단 바 위를 꽉 채움. 남는 높이는 변호사 사진이 가져감 */
-.hr2{padding-top:0}
-.hf{display:flex;flex-direction:column;height:calc(100vh - 156px);height:var(--fh,calc(100svh - 156px));min-height:380px;max-height:800px;padding-top:24px}
-.hr2::before{bottom:auto;height:calc(100vh - 156px);height:var(--fh,calc(100svh - 156px));min-height:380px;max-height:800px;background:linear-gradient(rgba(15,28,46,.93),rgba(15,28,46,.91) 45%,var(--navy) 78%),url(img/office_main2.jpg) 50% 50%/auto 128% no-repeat}
-.hf>*{flex:none}
-.hr2 .hs{margin-bottom:0}
-.hr2 .hp{background:none;flex:1 1 0;min-height:0;height:auto;margin-top:6px}
-.hr2 .hp img{position:absolute;left:50%;top:-10%;width:auto;height:150%;transform:translateX(-52%)}
-.hr2 .hp p{padding:44px 0 10px}
-.hr2 .hn{margin-top:0;border-bottom:0}
-.ha{margin-top:26px}
-@media(max-height:780px){.hf{padding-top:14px}.hr2 .hk{font-size:14px}.hr2 .hk b{display:inline;margin-left:6px;font-size:16px}.hr2 h1{margin-top:6px;line-height:1.17}.hr2 .hs{margin-top:7px;font-size:16px;line-height:1.42}.hr2 .hp{margin-top:4px}.hr2 .hp img{height:165%;top:-13%}.hr2 .hp p{padding:34px 0 7px}.hr2 .hn p{padding:10px 2px 9px}}
-@media(max-height:700px){.hf{padding-top:12px}.hr2 .hp img{height:165%;top:-13%}.hr2 .hp p{padding:30px 0 6px;font-size:15px}.hr2 .hp b{font-size:21px}.hr2 .hn p{padding:9px 2px 8px}}
-.hm{margin:0 -10px;padding:16px 0 18px;border-top:1px solid rgba(255,255,255,.18)}
-.hm p{margin:0;font-size:min(6vw,24px);line-height:1.34;font-weight:800;letter-spacing:-.055em}.hm b{color:var(--amber);font-weight:900}
-.hm span{display:block;margin-top:9px;font-size:16px;line-height:1.48;letter-spacing:-.045em;color:rgba(255,255,255,.78)}
-@media(max-height:780px){.hm{padding:11px 0 13px}.hm p{font-size:min(5.7vw,22px)}.hm span{margin-top:6px;font-size:15px;line-height:1.42}}
-@media(max-height:700px){.hm{padding:9px 0 10px}.hm p{font-size:min(5.5vw,20px);line-height:1.3}.hm span{margin-top:4px;font-size:14px;line-height:1.38}}
-.hm{padding:20px 0 22px}.hm p{font-size:min(8.4vw,36px);line-height:1.28;font-weight:900;letter-spacing:-.065em;white-space:nowrap}
-.hm span{margin-top:12px;font-size:min(5vw,20px);line-height:1.45;color:rgba(255,255,255,.88)}
-@media(max-height:780px){.hm{padding:14px 0 16px}.hm p{font-size:min(8.2vw,34px);line-height:1.25}.hm span{margin-top:8px;font-size:min(4.6vw,18px);line-height:1.4}}
-@media(max-height:700px){.hm{padding:10px 0 12px}.hm p{font-size:min(7.9vw,30px);line-height:1.22}.hm span{margin-top:6px;font-size:min(4.4vw,16.5px);line-height:1.36}}
-.hr2 h1{font-size:min(12vw,58px);line-height:1.14}.hr2 h1 em{display:block;font-size:min(8.9vw,43px);line-height:1.24}
-@media(max-height:700px){.hr2 h1{font-size:min(11.2vw,41px)}.hr2 h1 em{font-size:min(8.9vw,34px);line-height:1.2}}
-/* 첫 화면은 변호사 사진까지, 다음 구간은 밝은 바탕으로 구분 */
-.top.hr2{min-height:0;padding-bottom:0}
-.hr2 .hp{margin-top:12px}.hr2 .hp img{height:128%;top:-4%}.hr2 .hp p{padding:60px 0 18px}
-.s2{background:var(--ivory);color:var(--navy);padding:52px 22px 56px;text-align:center}
-.s2 .hm{padding:0;border-top:0}.s2 .hm b{color:var(--amber-d)}.s2 .hm span{margin-top:14px;font-size:min(5vw,20px);color:#4b5563}
-.s2 .hm p{font-size:min(8.4vw,36px)}
-.s2 .ha{margin-top:32px;padding:20px 16px 14px;box-shadow:0 10px 30px -10px rgba(15,28,46,.22)}
-.s2 .ha h2{font-size:21px;margin-bottom:12px}.s2 .ha button{height:54px;font-size:17.5px}
-@media(max-height:780px){.hf{padding-top:18px}.hr2 .hk{font-size:15px}.hr2 .hk b{display:block;margin:1px 0 0;font-size:19px}.hr2 h1{margin-top:10px}.hr2 .hs{margin-top:9px}.hr2 .hp p{padding:46px 0 13px}}
-@media(max-height:600px){.hr2 .hk b{display:inline;margin-left:6px;font-size:16px}}
 </style>
-<!-- Facebook Pixel Code -->
+<!-- 메타 픽셀: 실제 주소에서만 켜짐 (내 컴퓨터에서 열어본 시안은 집계 안 됨) -->
 <script>
+if(location.hostname==='youngminlaw.github.io'){
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -431,437 +99,190 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window,document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
- fbq('init', '1572188264779374');
-fbq('track', 'PageView');
-</script>
-<noscript>
- <img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1572188264779374&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Facebook Pixel Code -->
-<script>
-document.addEventListener('error',function(e){var m=e.target;if(m.tagName!=='IMG'||m.width===1)return;var b=m.closest('[data-yt]');
-  if(b&&!m.dataset.f){m.dataset.f=1;m.src='https://i.ytimg.com/vi/'+b.dataset.yt+'/hqdefault.jpg'}else m.style.visibility='hidden'},true);
+fbq('init','1572188264779374');
+fbq('track','PageView');
+}
 </script>
 </head>
 <body>
-
+<main>
 
 <!-- 첫 화면 -->
-<section class="top hr hr2">
-  <div class="hf">
-  <p class="hk">개인회생 · 파산 전문<b>법무법인 영민</b></p>
-  <h1>상담 한 번으로<em>수천만원의 빚이 사라집니다.</em></h1>
-  <p class="hs">법이 정한 만큼만 갚고<br>남은 빚은 면책받는 제도가 있습니다</p>
-  <div class="hp"><img src="img/park_hero.webp" alt="박희영 대표변호사"><p><b>박희영</b> 대표변호사</p></div>
+<section class="pg" id="home">
+  <p class="br">개인회생 · 파산 전문<b>법무법인 영민</b></p>
+  <h1>내 빚, 얼마까지<br><em>탕감받을 수 있을까?</em></h1>
+  <div class="sheet">
+    <dl><div><dt>지금 내 빚</dt><dd><span class="bl"></span>만 원</dd></div><div><dt>나눠 갚을 돈</dt><dd><span class="bl"></span>만 원</dd></div></dl>
+    <p class="tt">탕감 가능한 금액<b>얼마일까요?</b></p>
   </div>
+  <button class="cta" id="start">내 탕감금액 조회하기</button>
+  <small>질문 3개만 누르면 바로 나옵니다</small>
 </section>
-
-<!-- 상담 권유 + 빚 금액 고르기 -->
-<section class="s2">
-  <div class="hm"><p>혼자 버티던 시간을 끝낼<br><b>첫 번째 상담</b>을 시작해 보세요.</p><span>지긋지긋한 독촉 전화에서 벗어나<br>일상을 다시 시작할 수 있습니다.</span></div>
-  <div class="ha" id="tGo"><h2>빚이 모두 얼마쯤 되나요?</h2>
-    <div><button type="button">3천만 원 미만</button><button type="button">3천만~5천만 원</button><button type="button">5천만~1억 원</button><button type="button">1억 원 이상</button></div>
-    <p>누르면 1분 자가진단이 시작됩니다</p></div>
-</section>
-
-<!-- 대표변호사 -->
-<section class="ph">
-  <p class="q">“패소가 확실한 사건은<br><em>수임하지 않습니다.</em>”</p>
-  <p class="s">안 되는 사건이면 먼저 솔직하게 말씀드립니다.</p>
-<div class="in"><div class="ct"><img src="img/cert_s.jpg" alt="대한변호사협회 도산 전문분야 등록증서"><p>대한변호사협회에<br><b>도산 전문분야</b>로<br>등록된 변호사입니다</p></div><div class="v1 tv"><p>SBS Biz <b>「1%의 비밀 고수열전」</b>에<br>개인회생·파산 전문가로 출연했습니다</p><button data-yt="AHYS_ziRV2I" data-n="1"><img src="img/clip_AHYS_ziRV2I.jpg" alt="" loading="lazy"><span>방송 보기 <small>2분 51초</small></span></button></div>
-    <ul class="bio"><li>고려대학교 법학과</li><li>전 법무법인 대륙아주</li><li>법무부 마을변호사</li><li>2013년 법률사무소 영민, 2018년 법무법인 영민</li></ul></div>
-</section>
-
-<!-- 이런 상황이라면 -->
-<section class="talk st">
-  <div class="in">
-    <h2 class="h2">혹시 지금,<br><em>이런 상황인가요?</em></h2>
-    <ul class="sl"><li>월급날인데 통장에 남는 돈이 없다</li><li>카드값을 다른 카드로 막고 있다</li><li>모르는 번호로 전화가 오면 심장이 뛴다</li><li>배우자에게 아직 빚 얘기를 못 했다</li><li>매달 갚는데 원금은 그대로다</li><li>압류될 수 있다는 문자를 받았다</li></ul>
-    <p class="big">개인회생과 파산은 숨을 일이 아니라<br><b>법이 만들어 둔 제도</b>입니다.</p>
-    <button type="button" class="btn " data-go="#dg">나도 되는지 1분 진단<i></i></button>
-  </div>
-</section>
-
-<!-- 상담 사례 -->
-<section class="qz">
-  <div class="in">
-    <h2 class="h2">실제 상담 사례,<br><em>변호사가 직접 답합니다</em></h2>
-    <p class="lead">법무법인 영민이 맡거나 상담한 사례입니다. 영상을 누르면 끝까지 볼 수 있어요.</p>
-    <div class="it" data-case="3">
-      <h3>서른 살에<br>빚이 10억입니다</h3>
-      <dl><dt>하던 일</dt><dd>프랜차이즈 호프집</dd><dt>빚</dt><dd>10억 원 정도</dd></dl>
-      <p class="ask">이렇게 젊은데 파산이 될까요?</p>
-      <div class="an"><button data-yt="MictTfnd9SA" data-n="7"><img src="img/clip_MictTfnd9SA.jpg" alt="" loading="lazy"><span>변호사 답 영상 보기 <small>33초</small></span></button>
-        <div class="tx"><small>변호사의 답</small><strong>약 1년 2개월 만에 면책됐습니다</strong><p>고민 없이 파산으로 신청한 사건입니다. 신청하고 1년 2개월 정도 지나 면책 결정을 받았습니다.</p></div></div>
-    </div>
-    <div class="it" data-case="4">
-      <h3>서른아홉,<br>PC방 문을 닫아야 했습니다</h3>
-      <dl><dt>하던 일</dt><dd>PC방 운영</dd><dt>빚</dt><dd>약 9천만 원</dd></dl>
-      <p class="ask">회생과 파산 중 무엇이 맞을까요?</p>
-      <div class="an"><button data-yt="IihYnkUIj3g" data-n="2"><img src="img/clip_IihYnkUIj3g.jpg" alt="" loading="lazy"><span>변호사 답 영상 보기 <small>44초</small></span></button>
-        <div class="tx"><small>결과</small><strong>약 10개월 만에 면책됐습니다</strong><p>처음에는 개인회생을 검토했지만, 실제로 돈을 벌 수 있는 상황을 따져 개인파산으로 방향을 바꿨습니다.</p></div></div>
-    </div>
-    <div class="it" data-case="1">
-      <h3>65세, 실직하고<br>실업급여로 버팁니다</h3>
-      <dl><dt>빚</dt><dd>5천만 원 (절반은 아내가 남긴 빚)</dd><dt>들어오는 돈</dt><dd>실업급여 월 180만 원, 6개월 남음</dd><dt>재산</dt><dd>없음</dd></dl>
-      <p class="ask">매달 180만 원을 받는데 파산이 될까요?</p>
-      <div class="an"><button data-yt="6vA1wWkwYOQ" data-n="5"><img src="img/clip_6vA1wWkwYOQ.jpg" alt="" loading="lazy"><span>변호사 답 영상 보기 <small>32초</small></span></button>
-        <div class="tx"><small>변호사의 답</small><strong>파산 신청이 가능합니다</strong><p>실업급여는 잠깐 받는 돈입니다. 생활비 정도밖에 안 되니 소득이 없는 것으로 보고, 파산을 신청할 수 있는 요건이 됩니다.</p></div></div>
-    </div>
-    <div class="it" data-case="2">
-      <h3>치킨집은<br>계속하고 싶습니다</h3>
-      <dl><dt>빚</dt><dd>2억 원</dd><dt>남는 돈</dt><dd>월 300만 원 정도</dd><dt>가족</dt><dd>중학생 자녀 1명</dd><dt>재산</dt><dd>가게 보증금 5천만 원</dd></dl>
-      <p class="ask">장사하면서 개인회생이 될까요?</p>
-      <div class="an"><button data-yt="hDy7uQfoVuU" data-n="6"><img src="img/clip_hDy7uQfoVuU.jpg" alt="" loading="lazy"><span>변호사 답 영상 보기 <small>1분 42초</small></span></button>
-        <div class="tx"><small>변호사의 답</small><strong>영업은 계속할 수 있습니다</strong><p>다만 가진 재산보다는 많이 갚아야 합니다. 보증금이 5천만 원이니, 생활비를 줄여 월 100만 원씩 5년을 갚는 식으로 맞춰갑니다.</p></div></div>
-    </div>
-    <p class="note">조건이 비슷해도 재산, 소득, 법원 판단에 따라 결과는 다를 수 있습니다.</p>
-  </div>
-</section>
-
-<!-- 회생·파산 알아보기 -->
-<section class="info" id="info">
-  <div class="in">
-    <h2 class="h2">신청 전에<br><em>이것만은 알고 가세요</em></h2>
-    <p class="lead">좋은 점만 말하지 않고 불편한 점도 적었습니다.</p>
-    <div class="tb" data-tabs="info"><button type="button" class="on" data-t="a">개인회생</button><button type="button" data-t="b">개인파산</button></div>
-    <div class="pn" data-p="a"><h3>이런 분이 신청해요</h3><ul class="ck"><li>월급, 장사, 프리랜서 등 매달 소득이 있는 분</li><li>가진 재산보다 빚이 많은 분</li><li>담보 없는 빚 10억 원, 담보 있는 빚 15억 원 이하인 분</li></ul><h3>좋은 점</h3><ul class="dt"><li>압류와 독촉을 멈춰달라고 법원에 신청할 수 있어요</li><li>집, 차, 가게를 지키면서 진행할 수 있어요</li><li>주식이나 코인으로 생긴 빚도 신청할 수 있어요</li></ul><h3>미리 알아둘 점</h3><ul class="dt"><li>3년에서 5년 동안 매달 빠짐없이 갚아야 해요</li><li>갚는 동안 새 대출과 카드 발급이 어려워요</li><li>재산을 숨기면 기각될 수 있어요</li></ul></div>
-    <div class="pn" data-p="b" hidden><h3>이런 분이 신청해요</h3><ul class="ck"><li>소득이 없거나 생계비에 못 미치는 분</li><li>가진 재산을 다 팔아도 빚을 갚을 수 없는 분</li><li>빚 금액에는 한도가 없어요</li></ul><h3>좋은 점</h3><ul class="dt"><li>몇 년씩 나눠 갚지 않고 면책을 신청해요</li><li>65세 실직자, 기초생활수급자도 신청할 수 있어요</li><li>면책되면 직업 제한도 풀려요</li></ul><h3>미리 알아둘 점</h3><ul class="dt"><li>가진 재산은 정리하는 것이 원칙이에요</li><li>도박이나 낭비가 원인이면 면책이 안 될 수 있어요</li><li>세금 등 일부 빚과 보증인의 빚은 남아요</li></ul></div>
-    <h3 class="tt">한눈에 비교하면</h3>
-    <div class="cp"><div></div><b>개인회생</b><b>개인파산</b><i>갚는 방법</i><p>3년, 길면 5년 동안 나눠 갚고 남은 빚은 면책 신청</p><p>재산을 정리한 뒤 남은 빚은 면책 신청</p><i>소득</i><p>매달 들어오는 소득이 있어야 함</p><p>없거나 생계비에 못 미쳐도 가능</p><i>빚 한도</i><p>담보 없는 빚 10억 원, 담보 있는 빚 15억 원까지</p><p>한도 없음</p><i>집·차</i><p>지킬 수 있지만 재산 가치보다는 많이 갚아야 함</p><p>정리하는 것이 원칙</p><i>가게·사업</i><p>하면서 진행 가능</p><p>재산이 정리돼 이어가기 어려울 수 있음</p><i>직업</i><p>제한 없음</p><p>일부 직업은 면책 전까지 제한</p></div>
-    <p class="note">일반적인 기준이며, 사정과 법원 판단에 따라 달라질 수 있습니다.</p>
-  </div>
-</section>
-
-<!-- 1분 자가진단 -->
-<section class="dg" id="dg">
-  <div class="in">
-    <h2 class="h2">그럼 나는?<br><em>1분 자가진단</em></h2>
-    <div class="tb t3" data-tabs="dg"><button type="button" class="on" data-t="0">신청 가능성</button><button type="button" data-t="1">빚 종류</button><button type="button" data-t="2">급한 정도</button></div>
-    <div class="dgb" id="dgb"></div>
-  </div>
-</section>
-
-<!-- 영민 -->
-<section class="why">
-  <div class="in">
-    <h2 class="h2">법무법인 영민은<br><em>이렇게 일합니다</em></h2>
-    <figure><img src="img/office_s.jpg" alt="법무법인 영민 사무실"></figure>
-    <ul class="wi"><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5a12 12 0 0 1 12 12c0 8-12 18-12 18S8 25 8 17A12 12 0 0 1 20 5z"/><circle cx="20" cy="17" r="4.5"/></svg><b>전국 비대면</b><span>방문 없이 비대면으로<br>가능합니다</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="8" width="28" height="26" rx="3"/><path d="M6 16h28M13 4v7M27 4v7M12 23h4M18 23h4M24 23h4M12 28h4M18 28h4"/></svg><b>수임료 분납</b><span>수임료를 나누어<br>납부할 수 있습니다</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 4h14l8 8v24H10z"/><path d="M24 4v8h8M15 24l4 4 8-9"/></svg><b>서류 대행</b><span>필요한 서류를<br>대신 준비합니다</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 36V22M20 22C20 14 9 16 9 6M20 22c0-8 11-6 11-16M4 11l5-6 5 6M26 11l5-6 5 6"/></svg><b>맞는 제도 안내</b><span>파산이 더 적합하면<br>파산으로 진행합니다</span></li><li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 7h28v20H19l-8 7v-7H6z"/><path d="M14 17l4.500 4L27 13"/></svg><b>정직한 상담</b><span>신청이 어려운 사건은<br>미리 말씀드립니다</span></li></ul>
-  </div>
-</section>
-
-<!-- 절차 -->
-<section class="sp"><div class="in">
-  <h2 class="h2">상담부터 면책까지<br><em>여섯 단계</em>로 갑니다</h2>
-  <ol><li><b>상담</b><p>빚, 소득, 재산을 듣고 어떤 방법이 맞는지 봅니다.</p></li><li><b>서류 준비</b><p>소득과 빚을 증명할 서류 준비를 대신해 드립니다.</p></li><li><b>법원 신청</b><p>신청서를 내면서 압류와 독촉을 멈추는 신청도 함께 검토합니다.</p></li><li><b>법원 결정</b><p>회생은 갚을 계획을 인가받고, 파산은 선고를 받습니다.</p></li><li><b>갚기 또는 재산 정리</b><p>회생은 정해진 금액을 매달 갚고, 파산은 재산을 정리합니다.</p></li><li><b>면책</b><p>남은 빚의 책임에서 벗어나는 마지막 결정입니다.</p></li></ol>
-  <button type="button" class="btn navy" data-go="#apply">무료상담 신청하기<i></i></button>
-</div></section>
 
 <!-- 질문 -->
-<section class="fq"><div class="in">
-  <h2 class="h2">상담 전에<br><em>많이 물어보세요</em></h2>
-  <details><summary>가족이나 회사가 알게 되나요?</summary><p>법원이 가족이나 회사에 따로 알리지는 않습니다. 다만 월급이 압류된 상태이거나 집으로 서류가 가면 알게 될 수 있어, 받는 곳과 방법을 상담에서 먼저 정합니다.</p></details><details><summary>지방에 사는데 신청할 수 있나요?</summary><p>네, 전국 어디서나 비대면으로 진행할 수 있습니다. 사무실에 오지 않으셔도 됩니다.</p></details><details><summary>매달 얼마나 갚게 되나요?</summary><p>월급에서 생계비를 뺀 금액이 기본입니다. 2026년 기준 생계비는 1인 약 154만 원, 2인 약 252만 원, 3인 약 322만 원입니다. 가진 재산과 사정에 따라 달라집니다.</p></details><details><summary>재산이 있어도 되나요?</summary><p>신청할 수 있습니다. 다만 재산이 빚보다 많으면 어렵고, 회생은 가진 재산의 가치보다 많이 갚아야 합니다.</p></details><details><summary>주식이나 코인으로 진 빚도 되나요?</summary><p>신청할 수 있습니다. 법원마다 보는 기준이 다르니 거래 내역을 챙겨두시면 좋습니다. 파산은 원인에 따라 면책이 제한될 수 있습니다.</p></details><details><summary>신용회복위원회를 이용 중인데 되나요?</summary><p>이용 중이어도 개인회생이나 파산을 검토할 수 있습니다. 지금 갚는 금액과 비교해 보고 정하시면 됩니다.</p></details><details><summary>이미 압류가 들어왔어요.</summary><p>지금도 신청할 수 있습니다. 압류를 멈춰달라는 신청을 함께 할 수 있는지 먼저 봅니다. 받은 서류를 버리지 말고 보관해 주세요.</p></details><details><summary>비용은 얼마인가요?</summary><p>빚의 종류와 채권자 수, 사건 내용에 따라 다릅니다. 상담에서 금액을 먼저 안내해 드리고, 수임료는 나눠 낼 수 있습니다. 상담은 무료입니다.</p></details>
-</div></section>
-
-<!-- 마지막 신청 -->
-<section class="apply" id="apply">
-  <div class="in grid">
-    <div class="side">
-      <h2 class="h2">망설이는 사이에도<br><em>이자는 쌓입니다.</em></h2>
-      <p class="lead">비밀보장 상담을 통해 원금과 이자를 탕감받으세요.</p>
-    </div>
-    <div class="fc" id="fc">
-      <div class="fp"><button type="button" id="fBk" hidden>이전</button><div><i></i></div><span>1 / 4</span></div>
-      <div class="fs1" data-s="0"><h3>빚이 모두<br>얼마쯤 되나요?</h3>
-        <div class="fo"><button type="button">3천만 원 미만</button><button type="button">3천만~5천만 원</button><button type="button">5천만~1억 원</button><button type="button">1억 원 이상</button></div></div>
-      <div class="fs1" data-s="1" hidden><h3>어디로<br>연락드릴까요?</h3>
-        <p class="fpk" id="fPk"></p>
-        <input type="text" id="fNm" placeholder="이름" autocomplete="name">
-        <input type="tel" id="fPh" placeholder="연락처 (- 없이)" inputmode="numeric" autocomplete="tel" maxlength="13">
-        <label class="ag"><input type="checkbox" id="fAg" checked>개인정보 수집·이용 동의 (필수)<button type="button" data-privacy>보기</button></label>
-        <button class="btn navy" id="fGo">무료상담 신청하기<i></i></button>
-        <p class="err" id="fErr"></p></div>
-      <div class="fs1" data-s="2" hidden><p class="fok">신청이 접수됐어요. 두 가지만 더 알려주세요.</p><h3>어떤 상담을<br>받고 싶나요?</h3>
-        <div class="fo k3"><button type="button">개인회생</button><button type="button">개인파산</button><button type="button">상담 후 결정</button></div></div>
-      <div class="fs1" data-s="3" hidden><h3>궁금하거나 남기고<br>싶은 말이 있나요?</h3>
-        <textarea id="fMsg" placeholder="안 적으셔도 괜찮아요"></textarea>
-        <button class="btn navy" id="fEnd">완료<i></i></button></div>
-    </div>
-  </div>
+<section class="pg" id="ask" hidden>
+  <div class="bar"><button type="button" id="back">이전</button><div><i></i></div><span></span></div>
+  <h2></h2><p class="hp"></p>
+  <div class="op"></div>
 </section>
+
+<!-- 결과 + 연락처 -->
+<section class="pg" id="res" hidden>
+  <div id="out"></div>
+  <h3 id="inv"></h3>
+  <div class="fm"><input type="text" id="gNm" placeholder="이름" autocomplete="name"><input type="tel" id="gPh" placeholder="연락처 (- 없이)" inputmode="numeric" autocomplete="tel" maxlength="13"></div>
+  <label class="ag"><input type="checkbox" id="gAg" checked>개인정보 수집·이용 동의 (필수)<button type="button" data-privacy>보기</button></label>
+  <button class="cta" id="gGo">무료 상담 신청하기</button>
+  <p class="err" id="gErr"></p>
+  <p class="nt" id="nt"></p>
+  <button class="re" id="re">처음부터 다시 조회하기</button>
+</section>
+</main>
 
 <footer><div class="in">
   <b>법무법인 영민</b> · 대표변호사 박희영 · 광고책임변호사 박희영<br>
   주사무소 서울 서초구 반포대로30길 70, 5층(서초동, 우성빌딩) · 분사무소 서울 서초구 서초대로49길 5, 202호<br>
   사업자등록번호 425-88-00769<br>
-  상담 결과는 개인 상황과 법원 판단에 따라 다를 수 있습니다.<br>
+  조회 금액은 예상이며, 개인 상황과 법원 판단에 따라 다를 수 있습니다.<br>
   세금처럼 탕감되지 않는 빚도 있습니다.<br>
   <a href="#" data-privacy>개인정보처리방침</a>
 </div></footer>
 
-<!-- 하단 고정 신청 바 -->
-<div class="qbar" id="qbar"><div class="in">
-  <p class="tt">회생 · 파산 <b>비밀보장 무료 상담</b></p>
-  <input type="text" id="bNm" placeholder="이름" autocomplete="name">
-  <input type="tel" id="bPh" placeholder="휴대폰 번호" inputmode="numeric" autocomplete="tel" maxlength="13">
-  <label class="qag"><input type="checkbox" id="bAg" checked>개인정보 동의 <a href="#" data-privacy>보기</a></label>
-  <button class="go" id="bGo">무료 상담 신청</button>
-</div></div>
-
-<!-- 하단 바 신청 뒤 추가 질문 -->
-<div class="qs" id="qs"><div class="dim"></div><div class="sh">
-  <p class="ok">신청이 접수됐어요</p>
-  <h3>조금만 더 알려주시면<br>더 정확하게 봐드려요</h3>
-  <p class="lb">빚이 모두 얼마쯤 되나요?</p>
-  <div class="fo" id="sDebt"><button type="button">3천만 원 미만</button><button type="button">3천만~5천만 원</button><button type="button">5천만~1억 원</button><button type="button">1억 원 이상</button></div>
-  <p class="lb">어떤 상담을 받고 싶나요?</p>
-  <div class="fo k3" id="sField"><button type="button">개인회생</button><button type="button">개인파산</button><button type="button">상담 후 결정</button></div>
-  <p class="lb">궁금하거나 남기고 싶은 말이 있나요? <small>(선택)</small></p>
-  <textarea id="sMsg" placeholder="안 적으셔도 괜찮아요"></textarea>
-  <button class="btn navy" id="sGo">완료</button>
-</div></div>
-
-<!-- 영상 창 -->
-<div class="pop" id="vpop"><div class="vw"><button class="x" aria-label="닫기">×</button><div class="v" id="vbox"></div><p>바깥을 누르면 닫혀요</p></div></div>
-<!-- 개인정보 창 -->
 <div class="pop" id="ppop"><button class="x" aria-label="닫기">×</button><div class="doc">
   <h5>개인정보 수집·이용 안내</h5>
-  <p>수집 항목: 이름, 휴대폰 번호, 상담 분야, 빚 금액대, 진단 답변, 남긴 말<br>이용 목적: 회생·파산 상담 연락 및 안내<br>보유 기간: 상담 종료 후 1년, 요청 시 즉시 파기<br>수집 주체: 법무법인 영민<br><br>동의를 거부하실 수 있으며, 거부 시 상담 신청이 제한됩니다.</p>
+  <p>수집 항목: 이름, 휴대폰 번호, 조회할 때 고른 답변(빚·소득·생활 인원)<br>이용 목적: 회생·파산 상담 연락 및 안내<br>보유 기간: 상담 종료 후 1년, 요청 시 즉시 파기<br>수집 주체: 법무법인 영민<br><br>동의를 거부하실 수 있으며, 거부 시 상담 신청이 제한됩니다.</p>
 </div></div>
 
 <script>
-document.documentElement.classList.add('js');
-const CONFIG={ENDPOINT:'https://script.google.com/macros/s/AKfycbw98XErN0eewVqCsEbtz1iQlTbaaCpfKkssmFJZAvJ4pg72S6aoFg4S0vCx4sRg_jNq/exec',META_PIXEL_ID:''};
+const CONFIG={ENDPOINT:'https://script.google.com/macros/s/AKfycbw98XErN0eewVqCsEbtz1iQlTbaaCpfKkssmFJZAvJ4pg72S6aoFg4S0vCx4sRg_jNq/exec'};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// 내 컴퓨터에서 열어본 시안은 실제 시트로 보내지 않음
+const OFF=CONFIG.ENDPOINT.includes('script.google.com')&&location.hostname!=='youngminlaw.github.io';
 
-/* ── 공통: 접수 ── */
+/* ── 질문 (v = 계산에 쓰는 금액, 만 원. 구간의 가운데 값) ── */
+const Q=[
+ {k:'debt',s:'빚',t:'갚아야 할 빚이<br>모두 얼마인가요?',h:'대출, 카드값을 모두 더해 주세요',
+  o:[['3천만 원 미만',2000],['3천만~5천만 원',4000],['5천만~7천만 원',6000],['7천만~1억 원',8500],['1억~2억 원',15000],['2억 원 이상',20000]]},
+ {k:'inc',s:'월 소득',t:'월 소득이<br>얼마인가요?',h:'세금을 떼고 실제로 받는 금액이에요',
+  o:[['150만 원 미만',120],['150만~200만 원',175],['200만~250만 원',225],['250만~300만 원',275],['300만~400만 원',350],['400만 원 이상',450],['소득 없음',0]]},
+ {k:'fam',s:'생활 인원',t:'그 소득으로 함께<br>생활하는 사람은요?',h:'나를 포함해서 골라 주세요',
+  o:[['나 혼자',1],['2명',2],['3명',3],['4명 이상',4]]}
+];
+
+/* ── 계산 ──
+   매달 갚는 돈 = 월 소득 - 생계비(2026년 기준중위소득 60%), 3년(36개월)
+   총액은 법정 최저변제액(5천만 미만 5%, 이상 3%+100만, 최대 3천만)보다 많아야 함
+   재산은 묻지 않아서 없는 것으로 봄. 회생 계산이 안 되면 숫자를 말하지 않고 상담으로 안내 */
+const LIVE=[0,154,252,322,390];
+function calc(debt,inc,fam){
+  // 소득이 가족 전체 생계비보다 적으면, 남는 돈이 생길 때까지 생계비 인원을 줄여서 계산 (갚는 돈이 늘어나는 쪽이라 금액을 부풀리지 않음)
+  let n=fam;while(n>1&&inc<=LIVE[n])n--;
+  const left=inc-LIVE[n];
+  if(left<=0)return{kind:'상담',why:'소득이 1인 생계비보다 적음, 파산도 검토'};
+  const low=Math.min(3000,debt<5000?debt*.05:debt*.03+100);
+  const tot=Math.max(left*36,low),cut=debt-tot;
+  if(cut<debt*.1)return{kind:'상담',why:'소득에 비해 빚이 적어 거의 줄지 않음'};
+  return{kind:'회생',cut,debt,tot,n,pay:Math.ceil(tot/36),pct:Math.floor(cut/debt*100)};
+}
+const won=m=>{const e=Math.floor(m/1e4),r=Math.round(m%1e4);return(e?e+'억'+(r?' ':''):'')+(r?r.toLocaleString()+'만':'')+' 원'};
+const flo=m=>Math.floor(m/100)*100;                          // 100만 원 아래는 버림
+
+/* ── 화면 넘기기: 휴대폰 뒤로 가기를 누르면 앞 질문으로 ── */
+let step=-1,A={},R=null;                                     // -1 첫 화면, 0~2 질문, 3 결과
+function show(n,push){
+  step=n;if(push)history.pushState({n},'');
+  $('#home').hidden=n!==-1;$('#ask').hidden=n<0||n>=Q.length;$('#res').hidden=n<Q.length;
+  if(n>=0&&n<Q.length)ask();if(n>=Q.length)result();
+  scrollTo(0,0);visit.step(n);
+}
+function ask(){
+  const q=Q[step],bx=$('.op');
+  $('.bar i').style.width=(step+1)/Q.length*100+'%';$('.bar span').textContent=(step+1)+' / '+Q.length;
+  $('#ask h2').innerHTML=q.t;$('#ask .hp').textContent=q.h;
+  bx.className='op'+(q.one?' one':'');
+  bx.innerHTML=q.o.map(([t],i)=>`<button type="button" data-i="${i}"${A[q.k]===i?' class="on"':''}>${t}</button>`).join('');
+}
+let busy=false;
+$('.op').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||busy)return;busy=true;
+  A[Q[step].k]=+b.dataset.i;$$('.op button').forEach(x=>x.classList.toggle('on',x===b));
+  setTimeout(()=>{busy=false;show(step+1,true)},170);
+});
+function result(){
+  if(Q.some(q=>A[q.k]===undefined))return show(-1);
+  const g=k=>Q.find(q=>q.k===k).o[A[k]][1];
+  R=calc(g('debt'),g('inc'),g('fam'));
+  const no=R.kind==='상담';$('#res').classList.toggle('no',no);
+  $('#out').innerHTML=no
+    ?`<h2>지금 조건으로는 바로<br>말씀드리기가 어렵습니다.</h2><p class="why">소득과 빚 내용을 함께 확인해야 정확합니다.</p>`
+    :`<p class="k">개인회생을 한다면</p><h2><b>최대 ${R.pct}%</b>탕감 가능!</h2>`;
+  $('#inv').innerHTML=no?'조금 더 자세한 상담이<br>필요해 보여요!':'해당 조건으로 안내드리겠습니다.';
+  $('#nt').innerHTML=(no?'':'고르신 구간의 가운데 금액으로 계산한 예상치입니다. '+`월 소득에서 2026년 기준 ${R.n}인 생계비 약 ${LIVE[R.n]}만 원을 빼고, 재산이 없는 경우로 계산했습니다. `)
+    +'빚이 생긴 이유, 재산, 법원 판단에 따라 달라지고, 세금처럼 탕감되지 않는 빚도 있습니다.';
+}
+addEventListener('popstate',e=>show(e.state?e.state.n:-1));
+history.replaceState({n:-1},'');
+$('#start').addEventListener('click',()=>show(0,true));
+$('#back').addEventListener('click',()=>history.back());
+$('#re').addEventListener('click',()=>{A={};show(-1,true)});
+
+/* ── 접수 ── */
 const SID='ym'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
-function utm(){const p=new URLSearchParams(location.search),o={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(k=>{const v=p.get(k)||sessionStorage.getItem('ym_'+k);if(v){o[k]=v;sessionStorage.setItem('ym_'+k,v)}});o.referrer=document.referrer;return o}
+function utm(){const p=new URLSearchParams(location.search),o={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(k=>{let v=p.get(k);try{v=v||sessionStorage.getItem('ym_'+k);if(v)sessionStorage.setItem('ym_'+k,v)}catch(e){}if(v)o[k]=v});o.referrer=document.referrer;return o}
 utm();
-let leadDone=false;
-function send(d){
-  const body={id:SID,page:location.href.split('?')[0],ts:new Date().toISOString(),...utm(),...d};
-  if(!CONFIG.ENDPOINT){console.log('[영민] 접수 주소 미연결',body);return}
-  fetch(CONFIG.ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body),keepalive:true}).catch(()=>{});
+const okPhone=v=>/^01[016789]\d{7,8}$/.test(v.replace(/\D/g,''));
+function lead(src,nm,ph){
+  const a=Q.filter(q=>A[q.k]!==undefined).map(q=>q.s+' '+q.o[A[q.k]][0]);
+  const res=R&&step>=Q.length?(R.kind==='상담'?'결과: 자세한 상담 필요 ('+R.why+')':`결과: 회생 최대 ${R.pct}%, 약 ${won(flo(R.cut))} 탕감 예상`):'';
+  const body={id:SID,page:location.href.split('?')[0],ts:new Date().toISOString(),...utm(),type:'lead',src,name:nm,phone:ph.replace(/\D/g,''),
+    field:res&&R.kind!=='상담'?'개인'+R.kind:'',memo:a.length?'[탕감금액 조회] '+[...a,res].filter(Boolean).join(' / '):''};
+  if(!OFF)fetch(CONFIG.ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body),keepalive:true}).catch(()=>{});
+  visit.lead(src);setTimeout(()=>location.href='complete.html',250);
 }
-function lead(d){send({type:'lead',...d});visit.lead(d.src==='하단 신청서'?'신청서':d.src)}
-function okPhone(v){return /^01[016789]\d{7,8}$/.test(v.replace(/\D/g,''))}
-
-$$('[data-go]').forEach(b=>b.addEventListener('click',()=>$(b.dataset.go).scrollIntoView({behavior:'smooth'})));
-$$('[data-tabs] button').forEach(b=>b.addEventListener('click',()=>{
-  [...b.parentElement.children].forEach(x=>x.classList.toggle('on',x===b));
-  if(b.parentElement.dataset.tabs==='dg'){dgT=+b.dataset.t;dgStep=0;dgA={};dgDraw()}
-  else $$('.pn').forEach(p=>p.hidden=p.dataset.p!==b.dataset.t);
-}));
-// 첫 화면 높이 = 보이는 화면 - 하단 바. 키보드가 올라와도 그대로, 폭이 바뀔 때만 다시 잼
-{let w=0;const f=()=>{if(innerWidth===w)return;w=innerWidth;document.documentElement.style.setProperty('--fh',innerHeight-$('#qbar').offsetHeight+1+'px')};f();addEventListener('resize',f)}
-// 첫 화면에서 고른 빚 금액: 진단은 다음 질문부터, 신청서·추가 질문에도 같은 답을 채움
-let hDebt='';
-$$('#tGo button').forEach((b,i)=>b.addEventListener('click',()=>{
-  hDebt=fAns=pick(b);
-  $('[data-tabs=dg] button').click();visit.dq(1);if(i){dgA={debt:'y'};dgStep=1;dgDraw()}
-  if(fStep<2){pick($$('.fs1[data-s="0"] .fo button')[i]);fStep=1;fDraw()}
-  pick($$('#sDebt button')[i]);
-  $('#dg').scrollIntoView({behavior:'smooth'});
-}));
-
-/* ── 1분 자가진단 ── */
-const DQ=[
- {k:'debt',s:'빚 1천만 원 넘음',t:'갚아야 할 빚이<br>1천만 원이 넘나요?',n:'빚이 크지 않으면 신청 비용까지 따져서 어느 쪽이 나은지 봅니다.'},
- {k:'late',s:'연체 중이거나 곧 연체',t:'지금 연체 중이거나<br>곧 밀릴 것 같나요?',y:'더 밀리기 전에 어디에, 얼마를 빌렸는지부터 정리합니다.'},
- {k:'over',s:'재산보다 빚이 많음',t:'가진 재산보다<br>빚이 더 많나요?',n:'재산이 빚보다 많으면 신청이 어려울 수 있어, 재산 값부터 확인합니다.'},
- {k:'seize',s:'압류·소송 있음',t:'압류나 소송 서류를<br>받은 적 있나요?',y:'압류나 소송은 순서가 급합니다. 멈추는 신청을 같이 할 수 있는지 먼저 봅니다.'},
- {k:'work',s:'신용회복위원회 이용 중',t:'신용회복위원회<br>채무조정을 받고 있나요?',y:'채무조정을 받는 중이어도 개인회생이나 파산을 검토할 수 있습니다.'},
- {k:'inv',s:'주식·코인·도박 빚 있음',t:'주식, 코인, 도박으로<br>생긴 빚도 있나요?',y:'투자나 도박 빚은 법원마다 보는 기준이 다릅니다. 쓴 내역을 챙겨두면 도움이 됩니다.'},
- {k:'inc',s:'매달 소득 있음',t:'매달 들어오는<br>소득이 있나요?'}
-];
-const dgb=$('#dgb');let dgStep=0,dgA={};
-let dgT=0;
-const DT=[
- {k:'bank',s:'은행·저축은행 대출',t:'은행이나 저축은행<br>대출이 있나요?'},
- {k:'card',s:'카드값·카드론·현금서비스',t:'카드값, 카드론,<br>현금서비스가 있나요?'},
- {k:'loan',s:'대부업·사채',t:'대부업체나 사채에서<br>빌린 돈이 있나요?',y:'대부업과 사채는 누구에게 얼마를 빌렸는지 적어두면 상담이 빨라집니다.'},
- {k:'ppl',s:'지인에게 빌린 돈',t:'가족이나 지인에게<br>빌린 돈이 있나요?',y:'지인에게 빌린 돈도 빠뜨리지 말고 함께 신고해야 합니다.'},
- {k:'grt',s:'보증 선 빚',t:'다른 사람 빚에<br>보증을 섰나요?',y:'보증 선 빚도 함께 정리할 수 있는지 봅니다.'},
- {k:'tax',s:'밀린 세금·보험료',t:'밀린 세금이나<br>보험료가 있나요?',y:'세금과 4대 보험료는 줄지 않는 경우가 많아 따로 계산합니다.'},
- {k:'home',s:'집·전세·차 담보대출',t:'집, 전세, 차를 담보로<br>빌린 돈이 있나요?',y:'담보대출은 집이나 차를 지킬지부터 정해야 합니다.'}
-],DU=[
- {k:'suit',s:'지급명령·소송 서류 받음',t:'지급명령이나 소송 서류를<br>받았나요?',y:'지급명령은 받은 날부터 2주 안에 이의신청을 해야 합니다. 날짜부터 확인하세요.'},
- {k:'lock',s:'통장·월급 압류됨',t:'통장이나 월급이<br>압류됐나요?',y:'압류를 멈추는 신청을 함께 할 수 있는지 먼저 봅니다.'},
- {k:'sell',s:'경매 예정',t:'집이나 물건이 경매로<br>넘어갈 예정인가요?',y:'경매는 날짜가 정해지면 시간이 많지 않습니다.'},
- {k:'call',s:'독촉 전화·문자',t:'독촉 전화나 문자가<br>계속 오나요?'},
- {k:'work2',s:'직장·가족에게 연락 감',t:'직장이나 가족에게도<br>연락이 갔나요?',y:'가족이나 직장에 빚을 알리는 독촉은 법으로 제한됩니다. 기록을 남겨두세요.'},
- {k:'stop',s:'카드 정지·한도 축소',t:'카드가 정지되거나<br>한도가 줄었나요?'}
-];
-const dgQ=()=>[DQ,DT,DU][dgT];
-function dgDraw(){
-  const Q=dgQ();if(dgStep>=Q.length)return dgResult();
-  dgb.innerHTML=`<div class="pg">${dgStep?'<button data-b>이전</button>':''}<div><i style="width:${dgStep/Q.length*100}%"></i></div><span>${dgStep+1} / ${Q.length}</span></div><h3><span>${Q[dgStep].t}</span></h3><div class="yn"><button data-v="n">아니요</button><button data-v="y">네</button></div>`;
-}
-function dgResult(){
-  const left=dgA.inc==='y',yn=dgQ().filter(q=>dgA[q.k]==='y').length;
-  const now=dgA.suit==='y'||dgA.lock==='y'||dgA.sell==='y';
-  const [field,head,why]=dgT===1?['',yn?`확인할 빚은<br>${yn}가지입니다`:'고르신 빚이<br>없습니다',yn?'종류마다 줄어드는 정도가 다릅니다. 빚 목록이 정확할수록 상담 결과도 정확해집니다.':'목록에 없는 빚이 있다면 상담에서 말씀해 주세요.']
-    :dgT===2?['',now?'지금 바로<br>상담이 필요합니다':yn?'더 미루지 않는 게<br>좋습니다':'아직 준비할<br>시간이 있습니다',now?'이미 법적 절차가 시작됐습니다. 받은 서류와 날짜부터 확인해야 합니다.':yn?'아직 압류 전입니다. 지금 준비하면 고를 수 있는 방법이 더 많습니다.':'급한 신호는 없습니다. 밀리기 전에 미리 알아보시면 좋습니다.']
-    :[left?'개인회생':'개인파산',`${left?'개인회생':'개인파산'}부터<br>상담받아 보세요`,left?'매달 소득이 있으면 생계비를 빼고 나눠 갚은 뒤, 남은 빚의 면책을 신청하는 방법을 먼저 봅니다.':'생계비를 빼고 갚을 돈이 남지 않으면, 재산을 정리하고 남은 빚의 면책을 신청하는 방법을 먼저 봅니다.'];
-  const tips=dgQ().map(q=>q[dgA[q.k]]).filter(Boolean);
-  dgb.innerHTML=`<div class="dgr"><small>답변으로 보면</small><strong>${head}</strong>
-  <p class="wy">${why}</p>
-  <p class="mo">내 탕감 금액은<br><b>상담에서 계산해 드려요</b></p>
-  ${tips.length?`<h4>상담 때 먼저 볼 것</h4><ul>${tips.map(x=>`<li>${x}</li>`).join('')}</ul>`:'<h4 style="margin-bottom:14px">정확한 방향은 상담으로 확인해 드려요</h4>'}
-  <input type="text" id="gNm" placeholder="이름" autocomplete="name"><input type="tel" id="gPh" placeholder="연락처 (- 없이)" inputmode="numeric" autocomplete="tel" maxlength="13">
-  <label class="ag"><input type="checkbox" id="gAg" checked>개인정보 수집·이용 동의 (필수)<button type="button" data-pv>보기</button></label>
-  <button class="btn" id="gGo">이 결과로 무료 상담 신청<i></i></button><p class="err" id="gErr"></p>
-  <button class="re" data-re>처음부터 다시</button>
-  <p class="tiny">답변만으로 본 참고용 결과입니다. 실제 신청 가능 여부는 상담과 법원 판단에 따라 달라집니다.</p></div>`;
-  dgb.dataset.field=field;
-}
-dgb.addEventListener('click',e=>{
-  const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.v){dgA[dgQ()[dgStep].k]=b.dataset.v;dgStep++;if(!dgT)visit.dq(dgStep>=dgQ().length?9:dgStep);dgDraw();if(dgStep>=dgQ().length)$('#dg').scrollIntoView({behavior:'smooth'});return}
-  if('b' in b.dataset){dgStep--;return dgDraw()}
-  if('re' in b.dataset){dgStep=0;dgA={};return dgDraw()}
-  if('pv' in b.dataset)return $('#ppop').classList.add('on');
-  if(b.id!=='gGo'||b.disabled)return;
-  const nm=$('#gNm').value.trim(),ph=$('#gPh').value,er=$('#gErr');
-  if(nm.length<2){visit.err('이름');er.textContent='이름을 적어주세요.';return $('#gNm').focus()}
-  if(!okPhone(ph)){visit.err('연락처');er.textContent='연락처를 다시 확인해주세요.';return $('#gPh').focus()}
-  if(!$('#gAg').checked){visit.err('동의');er.textContent='개인정보 동의가 필요합니다.';return}
-  er.textContent='';b.disabled=true;
-  const yes=dgQ().filter(q=>dgA[q.k]==='y').map(q=>q.s),no=dgQ().filter(q=>dgA[q.k]==='n').map(q=>q.s);
-  lead({src:'자가진단',name:nm,phone:ph.replace(/\D/g,''),field:dgb.dataset.field,
-    memo:['[자가진단] ','[빚 종류 진단] ','[급한 정도 진단] '][dgT]+(hDebt?'빚 '+hDebt+' / ':'')+'네: '+(yes.join(', ')||'없음')+' / 아니요: '+(no.join(', ')||'없음')});
-  doneConsult();
+$('#gGo').addEventListener('click',()=>{
+  const nm=$('#gNm').value.trim(),ph=$('#gPh').value,er=$('#gErr'),bad=(r,t,f)=>{visit.err(r);er.textContent=t;if(f)$(f).focus()};
+  if(nm.length<2)return bad('이름','이름을 적어주세요.','#gNm');
+  if(!okPhone(ph))return bad('연락처','연락처를 다시 확인해주세요.','#gPh');
+  if(!$('#gAg').checked)return bad('동의','개인정보 동의가 필요합니다.');
+  er.textContent='';$('#gGo').disabled=true;lead('탕감금액 조회',nm,ph);
 });
-
-/* ── 마지막 신청 카드 ── */
-const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function doneConsult(){setTimeout(()=>location.href='complete.html',250)}
-let fStep=0,fAns='',fKind='';
-const pick=b=>{[...b.parentElement.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');return b.textContent};
-// 접수 뒤에 받은 답은 같은 접수 줄에 채움
-const memoOf=(src,debt,msg)=>[debt&&'빚 '+debt,msg&&'남긴 말: '+msg].filter(Boolean).join(' / ').replace(/^(?=.)/,`[${src}] `);
-function fDraw(){
-  $$('.fs1').forEach(s=>s.hidden=+s.dataset.s!==fStep);
-  $('#fBk').hidden=!(fStep===1||fStep===3);$('.fp i').style.width=fStep/4*100+'%';$('.fp span').textContent=(fStep+1)+' / 4';
-  $('#fPk').textContent=fAns?'빚 '+fAns:'';
-}
-const fNext=()=>{fStep++;fDraw();$('#fc').scrollIntoView({behavior:'smooth'})};
-$$('.fs1[data-s="0"] .fo button').forEach(b=>b.addEventListener('click',()=>{fAns=pick(b);visit.fs('c');fNext()}));
-$$('.fs1[data-s="2"] .fo button').forEach(b=>b.addEventListener('click',()=>{fKind=pick(b);visit.fs('x');send({type:'extra',field:fKind});fNext()}));
-$('#fBk').addEventListener('click',()=>{fStep--;fDraw()});
-$('#fEnd').addEventListener('click',()=>{
-  if($('#fEnd').disabled)return;$('#fEnd').disabled=true;
-  const m=$('#fMsg').value.trim();if(m)send({type:'extra',field:fKind,memo:memoOf('신청서',fAns,m)});
-  doneConsult();
-});
-$('#fGo').addEventListener('click',()=>{
-  const nm=$('#fNm').value.trim(),ph=$('#fPh').value,er=$('#fErr');
-  if(nm.length<2){visit.err('이름');er.textContent='이름을 적어주세요.';return $('#fNm').focus()}
-  if(!okPhone(ph)){visit.err('연락처');er.textContent='연락처를 다시 확인해주세요.';return $('#fPh').focus()}
-  if(!$('#fAg').checked){visit.err('동의');er.textContent='개인정보 동의가 필요합니다.';return}
-  er.textContent='';
-  if($('#fGo').disabled)return;$('#fGo').disabled=true;
-  lead({src:'하단 신청서',name:nm,phone:ph.replace(/\D/g,''),memo:memoOf('신청서',fAns,'')});
-  document.activeElement.blur();fNext();
-});
-
-/* ── 하단 고정 바 ── */
-const qbar=$('#qbar');
-$('#bGo').addEventListener('click',()=>{
-  const nm=$('#bNm').value.trim(),ph=$('#bPh').value;
-  if(nm.length<2){visit.err('이름');$('#bNm').focus();$('#bNm').placeholder='이름을 적어주세요';return}
-  if(!okPhone(ph)){visit.err('연락처');$('#bPh').focus();$('#bPh').value='';$('#bPh').placeholder='번호를 확인해주세요';return}
-  if(!$('#bAg').checked){visit.err('동의');alert('개인정보 동의가 필요합니다.');return}
-  if($('#bGo').disabled)return;$('#bGo').disabled=true;
-  lead({src:'하단 바',name:nm,phone:ph.replace(/\D/g,'')});
-  window.__bname=nm;
-  $('#qs').classList.add('on');
-});
-$$('#sDebt button,#sField button').forEach(b=>b.addEventListener('click',()=>pick(b)));
-$('#sGo').addEventListener('click',()=>{
-  if($('#sGo').disabled)return;$('#sGo').disabled=true;
-  const on=id=>{const b=$(id+' .on');return b?b.textContent:''},field=on('#sField'),memo=memoOf('하단 바',on('#sDebt'),$('#sMsg').value.trim());
-  if(field||memo)send({type:'extra',field,memo});
-  $('#qs').classList.remove('on');
-  doneConsult(window.__bname||'',field);
-});
-
-/* ── 나타나기 ── */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
-$$('.rv').forEach(el=>io.observe(el));
-
-/* ── 영상 ── */
-const vp=$('#vpop'),vb=$('#vbox');
-$$('[data-yt]').forEach(b=>b.addEventListener('click',()=>{vb.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&start=0&playsinline=1&rel=0" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe>`;vp.classList.add('on')}));
-$$('.pop').forEach(p=>p.addEventListener('click',e=>{if(e.target===p||e.target.classList.contains('x')){p.classList.remove('on');if(p===vp)vb.innerHTML=''}}));
 $$('[data-privacy]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();$('#ppop').classList.add('on')}));
+$('#ppop').addEventListener('click',e=>{if(e.target.id==='ppop'||e.target.className==='x')$('#ppop').classList.remove('on')});
+{let w=0;const f=()=>{if(innerWidth===w)return;w=innerWidth;document.documentElement.style.setProperty('--fh',innerHeight+'px')};f();addEventListener('resize',f)}
 
-/* ── 방문 기록: 체류시간·스크롤·나간 구간 → 시트 '방문' 탭 (이름·연락처 등 입력 내용은 보내지 않음) ── */
+/* ── 방문 기록: 지금 시트의 '방문' 탭을 그대로 씀. 질문은 '자가진단 진행' 칸에 몇 번까지 갔는지 남음 ── */
 const visit=(()=>{
-  const api=CONFIG.ENDPOINT,local=location.protocol==='file:'||/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
-  // 내 컴퓨터에서 열어본 화면은 실제 시트에 기록하지 않음
-  if(!api||navigator.webdriver||(local&&api.includes('script.google.com')))return{lead(){},err(){},calc(){},cs(){},dq(){},fs(){}};
-  const rid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
+  if(OFF||navigator.webdriver)return{step(){},lead(){},err(){}};
+  const api=CONFIG.ENDPOINT,rid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
   let uid;try{uid=localStorage.getItem('ym_uid');if(!uid){uid=rid();localStorage.setItem('ym_uid',uid)}}catch(e){uid=rid()}
   const v={vid:rid(),uid,dwell:0,scroll:0,form:false,lead:'',last:0,secs:'',f:'',fl:'',q:'',ql:'',err:'',yt:'',calc:false,cs:'',dq:0,g:'',gl:'',
     device:/Mobi|Android|iPhone|iPod/i.test(navigator.userAgent)?'모바일':'PC',...utm()};
-  // 화면이 실제로 보이는 동안만 시간을 셈
-  let since=document.visibilityState==='visible'?Date.now():0,acc=0,later;
-  // 화면 순서대로 10구간. 어드민의 SECS와 순서가 같아야 함
-  const secs=['.top','.ph','.talk','.qz','#info','#dg','.why','.sp','.fq','#apply'].map($),near=[0,0,2,3,3,5,5,5,5,6];let at=0;const secT=secs.map(()=>0);
+  let since=document.visibilityState==='visible'?Date.now():0,acc=0,later,at=0;const T=Array(10).fill(0);
   function post(){
-    v.dwell=Math.min(1800,Math.round((acc+(since?Date.now()-since:0))/1000));v.secs=[at,...secT].join('|');  // 맨 앞은 마지막에 본 구간 번호
+    v.dwell=Math.min(1800,Math.round((acc+(since?Date.now()-since:0))/1000));v.secs=[at,...T].join('|');
     const body='visit:'+JSON.stringify(v);let ok=false;
     try{ok=navigator.sendBeacon&&navigator.sendBeacon(api,new Blob([body],{type:'text/plain'}))}catch(e){}
     if(!ok)fetch(api,{method:'POST',mode:'no-cors',body,keepalive:true}).catch(()=>{});
   }
-  const soon=()=>{clearTimeout(later);later=setTimeout(post,1500)};
-  function onScroll(){
-    const p=Math.min(100,Math.round((scrollY+innerHeight)/(document.documentElement.scrollHeight||1)*100));
-    if(p>v.scroll)v.scroll=p;
-    if($('#apply').getBoundingClientRect().top<innerHeight*.7)v.form=true;
-  }
-  addEventListener('scroll',onScroll,{passive:true});
-  // 화면 가운데에 걸린 구간을 1초마다 셈
-  setInterval(()=>{
-    if(document.visibilityState!=='visible')return;
-    let k=0,y0=-1e9;secs.forEach((s,i)=>{if(!s)return;const y=s.getBoundingClientRect().top;if(y<=innerHeight*.5&&y>y0){k=i;y0=y}});
-    at=k;v.last=near[k];if(secT[k]<999)secT[k]++;  // last는 시트에 적히는 이름(예전 7구간 중 가까운 곳)
-  },1000);
-  // 어느 칸까지 채웠는지만 기록: o 시작 · n 이름 · p 연락처 · c 빚 금액 (시트에는 예전 이름 '상담분야'로 보냄) · m 남기고 싶은 말 · s 버튼 · x 추가 질문 확인(신청서는 상담 종류 고름)
-  const NM={n:'이름',p:'연락처',c:'상담분야',m:'남기고 싶은 말',s:'신청 버튼'};
-  const add=(k,c)=>{if(!v[k].includes(c)){v[k]+=c;soon()}};
-  function track(root,k,which){
-    ['focusin','input','change'].forEach(ev=>$(root).addEventListener(ev,e=>{
-      const c=which(e.target);if(!c)return;
+  const soon=()=>{clearTimeout(later);later=setTimeout(post,1200)};
+  setInterval(()=>{if(document.visibilityState==='visible'&&T[at]<999)T[at]++},1000);
+  const NM={n:'이름',p:'연락처',s:'신청 버튼'},add=(k,c)=>{if(!v[k].includes(c)){v[k]+=c;soon()}};
+  [['#res','g']].forEach(([r,k])=>{
+    ['focusin','input'].forEach(ev=>$(r).addEventListener(ev,e=>{
+      const c=e.target.type==='tel'?'p':e.target.type==='text'?'n':'';if(!c)return;
       add(k,'o');if(v[k+'l']!==NM[c]){v[k+'l']=NM[c];soon()}
-      if(ev==='focusin')return;
-      if(c==='p'?okPhone(e.target.value):c==='c'?e.target.checked:e.target.value.trim())add(k,c);
+      if(ev==='input'&&(c==='p'?okPhone(e.target.value):e.target.value.trim()))add(k,c);
     }));
-  }
-  const kind=e=>e.type==='tel'?'p':e.tagName==='TEXTAREA'?'m':e.type==='text'?'n':e.closest('.chk')?'c':'';
-  track('#fc','f',kind);track('#qbar','q',kind);track('#dgb','g',kind);
-  $('#dgb').addEventListener('click',e=>{if(e.target.closest('#gGo')){add('g','o');add('g','s');v.gl=NM.s}},true);
-  [['#fGo','f'],['#bGo','q']].forEach(([b,k])=>$(b).addEventListener('click',()=>{add(k,'o');add(k,'s');v[k+'l']=NM.s},true));
-  $('#sGo').addEventListener('click',()=>add('q','x'),true);
-  $$('[data-yt]').forEach(b=>b.addEventListener('click',()=>add('yt',b.dataset.n)));
-
-  document.addEventListener('visibilitychange',()=>{
-    if(document.visibilityState==='hidden'){if(since){acc+=Date.now()-since;since=0}post()}else since=Date.now();
+    $('#gGo').addEventListener('click',()=>{add(k,'o');add(k,'s');v[k+'l']=NM.s},true);
   });
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){if(since){acc+=Date.now()-since;since=0}post()}else since=Date.now()});
   addEventListener('pagehide',()=>{if(document.visibilityState!=='hidden')post()});
-  onScroll();
-  setTimeout(post,1500);
-  // 인스타·페북 앱은 창을 닫을 때 기록이 빠지기도 해서 중간에도 저장
-  [8,20,45,90,180].forEach(s=>setTimeout(()=>{if(document.visibilityState==='visible')post()},s*1000));
-  return{lead(t){v.lead=t;if(t==='신청서')v.form=true;post()},err(r){v.err=r;soon()},
-    calc(){v.calc=true;soon()},cs(n){add('cs',n)},fs(c){add('f','o');add('f',c);if(NM[c])v.fl=NM[c];soon()},dq(n){if(n>v.dq){v.dq=n;soon()}}};
+  setTimeout(post,1500);[8,20,45,90,180].forEach(s=>setTimeout(()=>{if(document.visibilityState==='visible')post()},s*1000));
+  return{
+    step(n){const e=n>=Q.length;at=n<0?0:e?9:5;v.last=n<0?0:e?6:5;v.dq=Math.max(v.dq,n<0?0:e?9:n);v.scroll=Math.max(v.scroll,n<0?10:e?100:25+n*25);if(e)v.form=true;soon()},
+    lead(t){v.lead=t;post()},err(r){v.err=r;soon()}};
 })();
-dgDraw();
-
+visit.step(-1);
 </script>
 </body>
 </html>
