@@ -161,12 +161,13 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
       <p class="say" id="secSay"></p>
       <div class="sc"><table><thead><tr><th>구간</th><th>본 비율</th><th>머문 시간</th><th>여기서 나감</th></tr></thead><tbody id="secRows"></tbody></table></div>
     </section>
+    <section class="pn"><h2>직접 눌러봤나요</h2><p class="ht">새 구성으로 들어온 전체 방문 중 비율</p><div class="bars" id="playBars"></div></section>
     <div class="g2">
       <section class="pn"><h2>어디까지 내려봤나요</h2><p class="ht">그 위치까지 스크롤한 방문의 비율</p><div class="bars" id="scrollBars"></div></section>
       <section class="pn"><h2>얼마나 머물렀나요</h2><p class="ht">화면을 실제로 보고 있던 시간</p><div class="bars" id="dwellBars"></div></section>
       <section class="pn"><h2>하단 바, 어디서 멈췄나요</h2><p class="ht">하단 바에 입력을 시작한 방문 기준</p><div class="bars" id="quickBars"></div><div class="wy" id="quickWhy"></div></section>
       <section class="pn"><h2>신청서, 어디서 멈췄나요</h2><p class="ht">맨 아래 신청서를 본 방문 기준</p><div class="bars" id="formBars"></div><div class="wy" id="formWhy"></div></section>
-      <section class="pn"><h2>상담 영상을 봤나요</h2><p class="ht">영상 구간을 본 방문 중 재생을 누른 비율</p><div class="bars" id="ytBars"></div></section>
+      <section class="pn"><h2>상담 영상을 봤나요</h2><p class="ht">사례·영상 구간을 본 방문 중 재생을 누른 비율</p><div class="bars" id="ytBars"></div></section>
       <section class="pn"><h2>신청한 사람과 안 한 사람</h2><p class="ht">가운데 값 기준. 신청한 쪽은 입력한 시간도 포함돼요.</p><div class="sc"><table><thead><tr><th>구분</th><th>방문</th><th>머문 시간</th><th>스크롤</th></tr></thead><tbody id="cmpRows"></tbody></table></div></section>
     </div>
     <section class="pn"><h2 id="trT">날짜별 방문</h2><div class="lg2"><span><i style="background:#b9c1cd"></i>방문</span><span><i style="background:var(--amber)"></i>신청</span></div><div class="cols" id="trend"></div></section>
@@ -322,8 +323,8 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
   });
 
   // ---------- 방문 통계 ----------
-  var visits = null, SECS = ['첫 화면','약력','공감 글','상담 영상','신청서'];
-  var YT = ['퇴직금도 뺏길까','월급 적어도 가능','남친 대신 대출','회생·채무조정'];
+  var visits = null, SECS = ['첫 화면','탕감 계산기','공감 글','상담 사례','상담 영상','자가진단','신청서'];
+  var YT = ['퇴직금도 뺏길까','월급 적어도 가능','남친 대신 대출','회생·채무조정','사례 65세','사례 치킨집','사례 호프집'];
   document.querySelectorAll('.nav button').forEach(function(b){
     b.addEventListener('click', function(){
       document.querySelectorAll('.nav button').forEach(function(x){ x.classList.toggle('on', x===b); });
@@ -360,7 +361,9 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     var L=visits.filter(function(v){ return kday(v.t)>=from && (!camp||v.camp===camp) && (!dev||v.dev===dev); }), n=L.length;
     var W=L.filter(function(v){ return v.lead; }), O=L.filter(function(v){ return !v.lead; });
     var cnt=function(l,f){ return l.filter(f).length; };
-    var bar=cnt(W,function(v){ return v.lead==='하단 바'; });
+    var by=function(s){ return cnt(W,function(v){ return v.lead===s; }); };
+    // 새 구성(7구간)으로 기록된 방문만 구간 통계에 씀
+    var N=L.filter(function(v){ return String(v.secs).split('|').length===SECS.length; }), NO=N.filter(function(v){ return !v.lead; });
 
     $('vNote').textContent = n ? '방문 '+n+'회 · 모바일 '+pct(cnt(L,function(v){ return v.dev==='모바일'; }),n)+'%' : '이 기간에 방문 기록이 없어요. 새 버전을 올린 뒤부터 쌓여요.';
     $('kUsers').textContent = new Set(L.map(function(v){ return v.u; })).size+'명';
@@ -370,16 +373,19 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     $('kScroll').textContent = n ? Math.round(avg(L,function(v){ return v.s; }))+'%' : '-';
     $('kBounce').textContent = n ? '10초 안에 나감 '+pct(cnt(O,function(v){ return v.d<10; }),n)+'%' : '';
     $('kConv').textContent = n ? pct1(W.length,n)+'%' : '-';
-    $('kConvN').textContent = n ? '하단 바 '+bar+' · 신청서 '+(W.length-bar) : '';
+    $('kConvN').textContent = n ? '하단 바 '+by('하단 바')+' · 진단 '+by('자가진단')+' · 신청서 '+by('신청서') : '';
 
     // 나간 구간
-    var ex=SECS.map(function(s){ return cnt(O,function(v){ return v.out===s; }); }), worst=Math.max.apply(null,ex);
-    $('secSay').innerHTML = worst>0 ? '가장 많이 나간 곳은 <b>'+SECS[ex.indexOf(worst)]+'</b>이에요. 신청 안 한 방문의 '+pct(worst,O.length)+'%가 여기서 나갔어요.' : '';
-    $('secRows').innerHTML = n ? SECS.map(function(s,i){
-      var saw=L.filter(function(v){ return secT(v,i)>0 || v.out===s; });
-      return '<tr><td>'+s+'</td><td>'+pct(saw.length,n)+'%<small>'+saw.length+'회</small></td><td>'+(saw.length?dur(mid(saw.map(function(v){ return secT(v,i); }))):'-')+
-        '</td><td'+(ex[i]===worst&&worst?' class="w"':'')+'>'+pct(ex[i],O.length)+'%<small>'+ex[i]+'회</small></td></tr>';
+    var ex=SECS.map(function(s){ return cnt(NO,function(v){ return v.out===s; }); }), worst=Math.max.apply(null,ex);
+    $('secSay').innerHTML = (worst>0 ? '가장 많이 나간 곳은 <b>'+SECS[ex.indexOf(worst)]+'</b>이에요. 신청 안 한 방문의 '+pct(worst,NO.length)+'%가 여기서 나갔어요.' : '')+
+      (N.length<n ? '<br><small style="color:var(--sub)">옛 구성으로 기록된 '+(n-N.length)+'회는 뺐어요.</small>' : '');
+    $('secRows').innerHTML = N.length ? SECS.map(function(s,i){
+      var saw=N.filter(function(v){ return secT(v,i)>0 || v.out===s; });
+      return '<tr><td>'+s+'</td><td>'+pct(saw.length,N.length)+'%<small>'+saw.length+'회</small></td><td>'+(saw.length?dur(mid(saw.map(function(v){ return secT(v,i); }))):'-')+
+        '</td><td'+(ex[i]===worst&&worst?' class="w"':'')+'>'+pct(ex[i],NO.length)+'%<small>'+ex[i]+'회</small></td></tr>';
     }).join('') : none(4);
+    var hasN=function(v,k){ return String(v[k]||'')!==''; };
+    $('playBars').innerHTML = bars([['계산기 움직임',cnt(N,function(v){ return v.calc; })],['사례 답 열어봄',cnt(N,function(v){ return hasN(v,'cs'); })],['영상 재생',cnt(N,function(v){ return v.yt; })],['진단 시작',cnt(N,function(v){ return hasN(v,'dq'); })],['진단 끝까지',cnt(N,function(v){ return v.dq==='결과까지'; })],['진단 후 신청',cnt(N,function(v){ return v.lead==='자가진단'; }),1]],N.length);
 
     // 스크롤·체류
     var seen=L.filter(function(v){ return v.form || v.f; });
@@ -397,8 +403,8 @@ main{max-width:980px;margin:0 auto;padding:16px 16px 60px}
     $('formWhy').innerHTML = why(seen.filter(has('f','o')),'fl');
 
     // 영상
-    var vs=L.filter(function(v){ return secT(v,3)>0 || v.out==='상담 영상' || v.yt; });
-    $('ytBars').innerHTML = bars([['하나라도 재생',cnt(vs,function(v){ return v.yt; }),1]].concat(YT.map(function(t,i){ return [t,cnt(vs,has('yt',String(i+1)))]; })),vs.length);
+    var V=N.filter(function(v){ return secT(v,3)>0 || secT(v,4)>0 || v.yt; });
+    $('ytBars').innerHTML = bars([['하나라도 재생',cnt(V,function(v){ return v.yt; }),1]].concat(YT.map(function(t,i){ return [t,cnt(V,has('yt',String(i+1)))]; })),V.length);
 
     $('cmpRows').innerHTML = n ? [['신청함',W],['안 함',O]].map(function(x){ var l=x[1]; return '<tr><td>'+x[0]+'</td><td>'+l.length+'회</td><td>'+(l.length?dur(mid(l.map(function(v){ return v.d; }))):'-')+'</td><td>'+(l.length?Math.round(mid(l.map(function(v){ return v.s; })))+'%':'-')+'</td></tr>'; }).join('') : none(4);
 
